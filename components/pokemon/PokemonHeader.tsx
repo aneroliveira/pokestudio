@@ -33,8 +33,13 @@ export function PokemonHeader({ pokemon, visualInicial }: PokemonHeaderProps) {
   return (
     <div className="flex items-start justify-between gap-6">
       <div className="min-w-0 flex-1">
-        <p className="text-sm text-muted-foreground">
+        <p className="flex items-center gap-2 text-sm text-muted-foreground">
           {pokemon.oficial.numero || "#000"}
+          {pokemon.oficial.regiao && (
+            <span className="rounded-full border border-border px-2 py-0.5 text-xs font-medium">
+              {pokemon.oficial.regiao}
+            </span>
+          )}
         </p>
 
         <h2 className="text-3xl font-bold">

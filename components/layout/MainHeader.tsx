@@ -54,8 +54,10 @@ export function MainHeader() {
             sanduíche pedia dois toques pra trocar de página. Com 4 itens
             curtos cabe numa linha; se a tela for estreita demais, a faixa
             rola pro lado em vez de quebrar a altura do header (outros
-            componentes grudam em top-14 contando com ela). */}
-        <nav className="-mx-1 flex min-w-0 items-center gap-3 overflow-x-auto px-1 py-0.5 [scrollbar-width:none] sm:gap-4">
+            componentes grudam em top-14 contando com ela). O anel da Pokébola
+            (2px + 2px de offset) vazava o py-0.5 e, com overflow-x, virava
+            scroll vertical: py-1.5 dá espaço e o -my-1 mantém a altura. */}
+        <nav className="-mx-1 -my-1 flex min-w-0 items-center gap-3 overflow-x-auto overflow-y-hidden px-1 py-1.5 [scrollbar-width:none] sm:gap-4 [&::-webkit-scrollbar]:hidden">
           <Link
             href="/"
             aria-label="Home"

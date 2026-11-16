@@ -15,8 +15,18 @@ function formatarTitulo(titulo: string): string {
   return limpo.charAt(0).toUpperCase() + limpo.slice(1);
 }
 
+/** "Transferir" vermelho vem sem motivo nos dados (~210 Pokémon) e o chip
+ *  virava um span morto — no celular parecia botão quebrado. O texto padrão
+ *  faz ele abrir igual aos outros. */
+const MOTIVO_PADRAO: Record<string, string> = {
+  "Transferir|nao": "Melhor não — vale manter os que você tem.",
+};
+
 export function PokemonDecision({ pokemon }: PokemonDecisionProps) {
-  const { decisoes } = pokemon.studio.conhecimento;
+  const decisoes = pokemon.studio.conhecimento.decisoes.map((d) => ({
+    ...d,
+    motivo: d.motivo || MOTIVO_PADRAO[`${d.titulo}|${d.status}`],
+  }));
   // Uma decisão aberta por vez (acordeão). Guarda o título da aberta.
   const [aberta, setAberta] = useState<string | null>(null);
 

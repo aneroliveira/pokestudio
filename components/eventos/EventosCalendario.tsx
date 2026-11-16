@@ -87,11 +87,13 @@ function agruparPorDia(
   return mapa;
 }
 
-function tituloMes(ano: number, mes: number): string {
+/** O ano só aparece quando não é o corrente: "Novembro de 2026" +
+ *  "Dezembro de 2026" não cabiam lado a lado no celular e as abas rolavam. */
+function tituloMes(ano: number, mes: number, anoAtual: number): string {
   const data = new Date(Date.UTC(ano, mes, 1));
   const texto = data.toLocaleDateString("pt-BR", {
     month: "long",
-    year: "numeric",
+    ...(ano === anoAtual ? {} : { year: "numeric" }),
     timeZone: "UTC",
   });
   // Só a primeira letra — `capitalize` do Tailwind maiusculiza "de" também.
@@ -127,7 +129,7 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
     const data = new Date(Date.UTC(hoje.getUTCFullYear(), hoje.getUTCMonth() + deslocamento, 1));
     const ano = data.getUTCFullYear();
     const mes = data.getUTCMonth();
-    return { ano, mes, rotulo: tituloMes(ano, mes) };
+    return { ano, mes, rotulo: tituloMes(ano, mes, hoje.getUTCFullYear()) };
   });
   const rotulos = abasMeses.map((aba) => aba.rotulo);
 
