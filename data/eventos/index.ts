@@ -52,6 +52,18 @@ import { diaDeBatalhasMaxJaneiro } from "./dia-de-batalhas-max-janeiro";
 import { superMegaRaidDayJaneiro30 } from "./super-mega-raid-day-janeiro-30";
 import { communityDayFevereiro } from "./community-day-fevereiro";
 import { diaDeReidesFevereiro } from "./dia-de-reides-fevereiro";
+import { paraisoTropical } from "./paraiso-tropical";
+import { megaSlowbro } from "./mega-slowbro";
+import { reidesSombrosasDialga } from "./reides-sombrosas-dialga";
+import { celebracaoPokemonChampions } from "./celebracao-pokemon-champions";
+import { megaGengar } from "./mega-gengar";
+import { escolhaSeuCaminhoDestinos } from "./escolha-seu-caminho-destinos";
+import { megaSkarmory } from "./mega-skarmory";
+import { feriadoDeInverno } from "./feriado-de-inverno";
+import { megaGlalie } from "./mega-glalie";
+import { anoNovo2027 } from "./ano-novo-2027";
+import { megaFalinks } from "./mega-falinks";
+import { pesquisaDuolingo } from "./pesquisa-duolingo";
 
 /** Registro de todos os eventos. Um evento novo só precisa entrar aqui. */
 export const EVENTOS: Evento[] = [
@@ -108,6 +120,18 @@ export const EVENTOS: Evento[] = [
   superMegaRaidDayJaneiro30,
   communityDayFevereiro,
   diaDeReidesFevereiro,
+  paraisoTropical,
+  megaSlowbro,
+  reidesSombrosasDialga,
+  celebracaoPokemonChampions,
+  megaGengar,
+  escolhaSeuCaminhoDestinos,
+  megaSkarmory,
+  feriadoDeInverno,
+  megaGlalie,
+  anoNovo2027,
+  megaFalinks,
+  pesquisaDuolingo,
 ];
 
 export function buscarEvento(slug: string): Evento | undefined {
