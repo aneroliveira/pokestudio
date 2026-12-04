@@ -42,7 +42,7 @@ export const megaGlalie: Evento = {
   ],
   notaCuradoria: {
     texto:
-      "Mega Glalie é Mega de Gelo — o tipo está \"magro\" no plano (Baxcalibur 2907 → Cetitan 2375), então serve de apoio pro time de Gelo. Lugia é mais defensivo, entra pelo shiny. Todos com shiny.",
+      "Mega Glalie é Mega de Gelo — o tipo está \"magro\" no plano (Baxcalibur 2907 → Cetitan 2375), e nas Festas de fim de ano ele chega ao Super Max com Raio Congelante+ (170 de poder em reide) — vale juntar a Megaenergia dessas reides. Lugia é mais defensivo, entra pelo shiny. Todos com shiny.",
     linkPlano: true,
   },
 };
