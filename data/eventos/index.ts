@@ -64,6 +64,7 @@ import { megaGlalie } from "./mega-glalie";
 import { anoNovo2027 } from "./ano-novo-2027";
 import { megaFalinks } from "./mega-falinks";
 import { pesquisaDuolingo } from "./pesquisa-duolingo";
+import { tchibumDeVerao } from "./tchibum-de-verao";
 
 /** Registro de todos os eventos. Um evento novo só precisa entrar aqui. */
 export const EVENTOS: Evento[] = [
@@ -132,6 +133,7 @@ export const EVENTOS: Evento[] = [
   anoNovo2027,
   megaFalinks,
   pesquisaDuolingo,
+  tchibumDeVerao,
 ];
 
 export function buscarEvento(slug: string): Evento | undefined {
