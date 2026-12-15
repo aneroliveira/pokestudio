@@ -65,6 +65,13 @@ import { anoNovo2027 } from "./ano-novo-2027";
 import { megaFalinks } from "./mega-falinks";
 import { pesquisaDuolingo } from "./pesquisa-duolingo";
 import { tchibumDeVerao } from "./tchibum-de-verao";
+import { maratonaDoGeloAquecimento } from "./maratona-do-gelo-aquecimento";
+import { megaLatios } from "./mega-latios";
+import { reidesSombrosasPalkia } from "./reides-sombrosas-palkia";
+import { megaLatias } from "./mega-latias";
+import { fuiPescar } from "./fui-pescar";
+import { megaMawile } from "./mega-mawile";
+import { megaSteelix } from "./mega-steelix";
 
 /** Registro de todos os eventos. Um evento novo só precisa entrar aqui. */
 export const EVENTOS: Evento[] = [
@@ -134,6 +141,13 @@ export const EVENTOS: Evento[] = [
   megaFalinks,
   pesquisaDuolingo,
   tchibumDeVerao,
+  maratonaDoGeloAquecimento,
+  megaLatios,
+  reidesSombrosasPalkia,
+  megaLatias,
+  fuiPescar,
+  megaMawile,
+  megaSteelix,
 ];
 
 export function buscarEvento(slug: string): Evento | undefined {
