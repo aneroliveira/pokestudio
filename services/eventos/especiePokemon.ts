@@ -38,7 +38,12 @@ export interface EspeciePokemon {
 export function especiePorNome(nome: string): EspeciePokemon | undefined {
   const minusculo = nome.toLowerCase();
   const palavras = minusculo.split(/[\s(]+/).filter(Boolean);
-  const especie = palavras[0] === "mega" ? palavras[1] : palavras[0];
+  // Nome em PT-BR com duas palavras que não bate com o índice em inglês.
+  const especie = minusculo.startsWith("tipo nulo")
+    ? "type-null"
+    : palavras[0] === "mega"
+      ? palavras[1]
+      : palavras[0];
   const id = especie ? ID_POR_NOME.get(especie) : undefined;
   if (!id) return undefined;
 

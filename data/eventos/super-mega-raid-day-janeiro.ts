@@ -1,23 +1,33 @@
 import type { Evento } from "@/models/evento";
 
 /**
- * Fonte: pokemongo.com/pt_BR/news/save-the-date-s25 (agenda oficial da
- * próxima temporada) e
- * leekduck.com/events/super-mega-raid-day-january-2027 (horário),
- * confirmado 10/11/2026 — só data e horário.
+ * Fonte: pokemongo.com/pt_BR/news/froslass-super-mega-raid-day-2027
+ * (confirmado 18/12/2026). Slug mantido de quando o chefe ainda não tinha
+ * sido anunciado.
  */
 export const superMegaRaidDayJaneiro: Evento = {
   slug: "super-mega-raid-day-janeiro",
-  titulo: "Dia de Super Megarreides (09/01)",
+  titulo: "Dia de Super Megarreides: Froslass",
   periodo: {
     inicio: "2027-01-09T14:00:00-03:00",
     fim: "2027-01-09T17:00:00-03:00",
   },
   periodoTexto: "Sábado, 09/01, das 14h às 17h (horário local)",
   tema: "mega",
-  badge: "Chefe ainda não anunciado",
+  badge: "Estreia: Mega Froslass, já no nível Super Max",
+  estreias: {
+    lista: [
+      {
+        nome: "Mega Froslass",
+        tipos: ["Ice", "Ghost"],
+        origem: "Estreia em Super Megarreides, com shiny (mais chance nelas). Chega ao Super Max com Esfera Climática+ de Gelo (125 de poder em reide).",
+      },
+    ],
+    dica: "Froslass pega nas Super Megarreides já vem com Meganível 1 desbloqueado.",
+  },
   notaCuradoria: {
     texto:
-      "Só data e horário confirmados até agora — o chefe, os bônus e o ingresso ainda não saíram. Janeiro tem dois Dias de Super Megarreides (09/01 e 30/01).",
+      "Mega Froslass é Gelo/Fantasma — os dois tipos estão fracos no plano (Gelo \"magro\", Fantasma \"subnivelado\"), então vale juntar Megaenergia. Desafio global de 08/01 22h a 10/01 1h (Brasília) aumenta o poder da Esfera Climática+ e o PC da Mega no Super Max de 11/01 a 24/01. Bônus: até 20 Reides a Distância (08/01 21h → 10/01 1h), até 6 Passes de Reide grátis girando Ginásios. Ingresso (US$4,99, das 14h às 17h): até 14 Passes, mais chance de Doce Raro GG, +5.000 PE e +5.000 Poeira. Super Megarreides só aparecem em alguns Ginásios — ver no Mapa.",
+    linkPlano: true,
   },
 };

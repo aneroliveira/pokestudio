@@ -6,7 +6,7 @@ import type { Evento } from "@/models/evento";
  * Inverno" de antes era tradução provisória. Slug mantido pra não quebrar
  * link. Os fantasiados usam o sprite da forma normal; Mega Glalie chega ao
  * nível Super Max (as Megarreides dele são de 23/12 a 29/12, ver
- * mega-glalie.ts).
+ * mega-glalie.ts). Presente de Natal (login em 25/12): leekduck.com/events/holiday-gift-timed-research.
  */
 export const feriadoDeInverno: Evento = {
   slug: "feriado-de-inverno",
@@ -82,7 +82,7 @@ export const feriadoDeInverno: Evento = {
   ],
   notaCuradoria: {
     texto:
-      "Gelo está \"magro\" no plano (Baxcalibur 2907 → Cetitan 2375): Mega Glalie Super Max com Raio Congelante+ vira uma Mega de Gelo de verdade — juntar Megaenergia de Glalie na Pesquisa de Campo, no GO Pass e nas Megarreides dele (23/12 → 29/12). GO Pass grátis (Deluxe US$4,99; +6 ranques US$6,99): rank 1 dá metade da distância pra chocar ovos (Deluxe: 2× Poeira ao abrir presentes), rank 20 dá 1,5× PE em reides (Deluxe: +1 Passe de Reide grátis por dia). Tarefas extras do GO Pass a partir de 25/12 às 10h e sem limite diário de Pontos GO de 26/12 a 28/12. Resgatar até 30/12 às 20h.",
+      "Gelo está \"magro\" no plano (Baxcalibur 2907 → Cetitan 2375): Mega Glalie Super Max com Raio Congelante+ vira uma Mega de Gelo de verdade — juntar Megaenergia de Glalie na Pesquisa de Campo, no GO Pass e nas Megarreides dele (23/12 → 29/12). GO Pass grátis (Deluxe US$4,99; +6 ranques US$6,99): rank 1 dá metade da distância pra chocar ovos (Deluxe: 2× Poeira ao abrir presentes), rank 20 dá 1,5× PE em reides (Deluxe: +1 Passe de Reide grátis por dia). Tarefas extras do GO Pass a partir de 25/12 às 10h e sem limite diário de Pontos GO de 26/12 a 28/12. Resgatar até 30/12 às 20h. Presente de Natal: quem entrar no jogo em 25/12 ganha uma Pesquisa temporária com Delibird e Sudowoodo fantasiados, Ovo da Sorte, Doce Raro e Passe de Reide Premium — resgatar até 28/12 às 20h.",
     linkPlano: true,
   },
 };

@@ -4,9 +4,10 @@ import type { Evento } from "@/models/evento";
  * Fonte: pokemongo.com/pt_BR/news/save-the-date-go-tour-2027 (datas) e
  * leekduck.com/events/pokemon-go-tour-alola-global-2027 (atualizado
  * 04/12/2026, horários e conteúdo). Os presenciais (Kaohsiung e Los
- * Angeles, 19–21/02) ficam de fora do calendário. Nomes dos habitats e dos
+ * Angeles, 19–21/02) ficam de fora do calendário. Nome oficial "Tipo Nulo" confirmado em
+ * pokemongo.com/pt_BR/news/type-null-and-silvally (18/12/2026). Nomes dos habitats e dos
  * Pikachu fantasiados ainda em inglês no Leek Duck — trocar pelos oficiais
- * quando sair o post pt-BR. Type: Null não tem ícone no CDN do GO ainda —
+ * quando sair o post pt-BR. Tipo Nulo não tem ícone no CDN do GO ainda —
  * usa o sprite da PokeAPI.
  */
 export const goTourAlolaGlobal: Evento = {
@@ -18,10 +19,10 @@ export const goTourAlolaGlobal: Evento = {
   },
   periodoTexto: "Sábado, 27/02 e Domingo, 28/02/2027, das 10h às 18h (horário local)",
   tema: "lendario",
-  badge: "Estreia: Type: Null · ingresso US$14,99",
+  badge: "Estreia: Tipo Nulo · ingresso US$14,99",
   estreias: {
     lista: [
-      { nome: "Type: Null", tipos: ["Normal"], origem: "Estreia no jogo, com shiny — reides de 5 estrelas e Pesquisa Especial grátis (a partir de 22/02). Evolui pra Silvally com 20 corações de companheiro e 50 Doces." },
+      { nome: "Tipo Nulo", tipos: ["Normal"], origem: "Estreia no jogo, com shiny — reides de 5 estrelas e Pesquisa Especial grátis (a partir de 22/02). Evolui pra Silvally com 20 corações de companheiro e 50 Doces. Novo item: Fragmentos de Memória, trocados com o Professor Willow por discos que mudam o tipo do Silvally (e do golpe Multiataque)." },
       { nome: "Pikachu fantasiado de Elio e Selene", tipos: ["Electric"], origem: "Quatro fantasias novas (bonés e chapéus de Elio e Selene) — reides de 1 estrela nos dois dias." },
       { nome: "Comfey", tipos: ["Fairy"], origem: "Estreia global do shiny — Ovos de 10 km." },
     ],
@@ -32,7 +33,7 @@ export const goTourAlolaGlobal: Evento = {
       nivel: "5 estrelas — os dois dias",
       chefes: [
         {
-          nome: "Type: Null",
+          nome: "Tipo Nulo",
           tipos: ["Normal"],
           imagem: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/772.png",
         },
