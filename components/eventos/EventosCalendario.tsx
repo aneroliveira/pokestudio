@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { MiniaturasEvento } from "@/components/eventos/MiniaturasEvento";
 import { Tabs } from "@/components/ui/Tabs";
@@ -87,6 +88,24 @@ function agruparPorDia(
   return mapa;
 }
 
+/** Separa o que começa no dia do que já vinha de antes. Evento de várias
+ *  semanas repetido em toda casa escondia as novidades do calendário. */
+function separarDoDia(eventosDoDia: EventoDoDia[], diaKey: string) {
+  const comecam: EventoDoDia[] = [];
+  const emAndamento: EventoDoDia[] = [];
+  for (const item of eventosDoDia) {
+    const lista = diaISO(item.evento.periodo.inicio) === diaKey ? comecam : emAndamento;
+    lista.push(item);
+  }
+  return { comecam, emAndamento };
+}
+
+/** "2026-12-31T..." → "31/12". */
+function diaMes(iso: string): string {
+  const [, mes, dia] = diaISO(iso).split("-");
+  return `${dia}/${mes}`;
+}
+
 /** O ano só aparece quando não é o corrente: "Novembro de 2026" +
  *  "Dezembro de 2026" não cabiam lado a lado no celular e as abas rolavam. */
 function tituloMes(ano: number, mes: number, anoAtual: number): string {
@@ -137,6 +156,10 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
   const { ano, mes } = abasMeses.find((aba) => aba.rotulo === abaMes) ?? abasMeses[0];
 
   const [diaSelecionado, setDiaSelecionado] = useState<string | null>(null);
+  // Recolhido por padrão: cada casa mostra só o que começa no dia.
+  const [mostrarAndamento, setMostrarAndamento] = useState(false);
+  // Escolha manual no painel do dia aberto; null = padrão (ver `andamentoAberto`).
+  const [andamentoNoDia, setAndamentoNoDia] = useState<boolean | null>(null);
 
   const eventosPorDia = useMemo(() => agruparPorDia(eventos), [eventos]);
 
@@ -166,8 +189,25 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
           // O dia aberto era do outro mês — fecha pra não abrir uma semana
           // de fechamento que por acaso tenha o mesmo dia.
           setDiaSelecionado(null);
+          setAndamentoNoDia(null);
         }}
       />
+
+      <button
+        type="button"
+        aria-expanded={mostrarAndamento}
+        onClick={() => {
+          setMostrarAndamento((v) => !v);
+          setAndamentoNoDia(null);
+        }}
+        className="ml-auto flex items-center gap-1 rounded-full border border-border px-3 py-1.5 text-xs font-medium text-muted-foreground transition hover:text-foreground"
+      >
+        <ChevronDown
+          aria-hidden
+          className={cn("h-3.5 w-3.5 transition-transform", mostrarAndamento && "rotate-180")}
+        />
+        {mostrarAndamento ? "Recolher" : "Expandir"} eventos em andamento
+      </button>
 
       <div className="grid grid-cols-7 gap-1 text-center text-xs font-medium text-muted-foreground">
         {DIAS_SEMANA.map((dia, indice) => {
@@ -188,6 +228,14 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
           const eventosDoDiaExpandido = diaExpandidoNaSemana
             ? eventosPorDia.get(diaExpandidoNaSemana) ?? []
             : [];
+          const { comecam, emAndamento } = separarDoDia(
+            eventosDoDiaExpandido,
+            diaExpandidoNaSemana ?? "",
+          );
+          // Dia sem novidade já abre a lista: senão seriam dois toques pra
+          // ver qualquer coisa.
+          const andamentoAberto =
+            andamentoNoDia ?? (mostrarAndamento || comecam.length === 0);
           // A semana corrente ganha a faixa "Esta semana"; o tom de cada
           // casa vem do dia (ver `tempoDia` abaixo).
           const semanaAtual = semana[0] <= hojeKey && hojeKey <= semana[6];
@@ -213,6 +261,13 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
                   const eEhHoje = diaKey === hojeKey;
                   const eventosDoDia = eventosPorDia.get(diaKey) ?? [];
                   const temEventos = eventosDoDia.length > 0;
+                  const { comecam: comecamNoDia, emAndamento: seguemNoDia } =
+                    separarDoDia(eventosDoDia, diaKey);
+                  // Novidades sempre na frente, pra não caírem no "+N mais".
+                  const visiveis = mostrarAndamento
+                    ? [...comecamNoDia, ...seguemNoDia]
+                    : comecamNoDia;
+                  const recolhidos = mostrarAndamento ? 0 : seguemNoDia.length;
                   const selecionado = diaKey === diaSelecionado;
                   const diaDaSemana = data.getUTCDay();
                   const fimDeSemana = diaDaSemana === 0 || diaDaSemana === 6;
@@ -228,9 +283,10 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
                       type="button"
                       disabled={!temEventos}
                       aria-pressed={selecionado}
-                      onClick={() =>
-                        setDiaSelecionado((atual) => (atual === diaKey ? null : diaKey))
-                      }
+                      onClick={() => {
+                        setDiaSelecionado((atual) => (atual === diaKey ? null : diaKey));
+                        setAndamentoNoDia(null);
+                      }}
                       className={cn(
                         "flex min-h-[40px] flex-col items-start gap-1 rounded-xl border p-1 text-left transition sm:min-h-[64px] sm:p-1.5",
                         noMesAtual ? "border-border/60" : "border-border/30",
@@ -269,18 +325,23 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
                           a lista completa embaixo da semana. */}
                       {temEventos && (
                         <div className="flex flex-wrap gap-0.5 sm:hidden">
-                          {eventosDoDia.slice(0, 4).map(({ evento, estado }) => (
+                          {visiveis.slice(0, 4).map(({ evento, estado }) => (
                             <span
                               key={evento.slug}
                               aria-hidden
                               className={cn("h-1.5 w-1.5 shrink-0 rounded-full", COR_PONTO_ESTADO[estado])}
                             />
                           ))}
+                          {recolhidos > 0 && (
+                            <span className="text-[9px] leading-none text-muted-foreground">
+                              +{recolhidos}
+                            </span>
+                          )}
                         </div>
                       )}
 
                       <div className="hidden w-full flex-col gap-0.5 sm:flex">
-                        {eventosDoDia.slice(0, 2).map(({ evento, estado }) => (
+                        {visiveis.slice(0, 2).map(({ evento, estado }) => (
                           <span
                             key={evento.slug}
                             className={cn(
@@ -295,9 +356,14 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
                             <span className="truncate">{evento.titulo}</span>
                           </span>
                         ))}
-                        {eventosDoDia.length > 2 && (
+                        {visiveis.length > 2 && (
                           <span className="text-[10px] text-muted-foreground">
-                            +{eventosDoDia.length - 2} mais
+                            +{visiveis.length - 2} mais
+                          </span>
+                        )}
+                        {recolhidos > 0 && (
+                          <span className="truncate text-[10px] text-muted-foreground">
+                            +{recolhidos} em andamento
                           </span>
                         )}
                       </div>
@@ -308,7 +374,7 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
 
               {diaExpandidoNaSemana && eventosDoDiaExpandido.length > 0 && (
                 <div className="mt-1 space-y-2 rounded-xl border border-primary/30 bg-primary/5 p-3">
-                  {eventosDoDiaExpandido.map(({ evento, estado, miniaturas }) => (
+                  {comecam.map(({ evento, estado, miniaturas }) => (
                     <Link
                       key={evento.slug}
                       href={`/eventos/${evento.slug}`}
@@ -328,6 +394,41 @@ export function EventosCalendario({ eventos, hojeISO }: EventosCalendarioProps) 
                       <MiniaturasEvento miniaturas={miniaturas} className="mt-2" />
                     </Link>
                   ))}
+
+                  {emAndamento.length > 0 && (
+                    <div className={cn(comecam.length > 0 && "border-t border-border pt-2")}>
+                      <button
+                        type="button"
+                        aria-expanded={andamentoAberto}
+                        onClick={() => setAndamentoNoDia(!andamentoAberto)}
+                        className="flex w-full items-center gap-1.5 rounded-lg p-2 text-left text-sm font-medium text-muted-foreground transition hover:text-foreground"
+                      >
+                        <ChevronDown
+                          aria-hidden
+                          className={cn(
+                            "h-4 w-4 shrink-0 transition-transform",
+                            andamentoAberto && "rotate-180",
+                          )}
+                        />
+                        Em andamento ({emAndamento.length})
+                      </button>
+                      {andamentoAberto &&
+                        emAndamento.map(({ evento }) => (
+                          <Link
+                            key={evento.slug}
+                            href={`/eventos/${evento.slug}`}
+                            className="flex items-baseline justify-between gap-3 rounded-lg px-2 py-2 text-sm transition hover:bg-background/60"
+                          >
+                            <span className="min-w-0 font-medium">{evento.titulo}</span>
+                            <span className="shrink-0 text-xs text-muted-foreground">
+                              {diaISO(evento.periodo.fim) === diaExpandidoNaSemana
+                                ? "último dia"
+                                : `até ${diaMes(evento.periodo.fim)}`}
+                            </span>
+                          </Link>
+                        ))}
+                    </div>
+                  )}
                 </div>
               )}
             </div>

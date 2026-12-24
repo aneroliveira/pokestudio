@@ -22,8 +22,8 @@ type SpriteEventoProps = {
   /** Nome curado do evento — só pro rótulo acessível do link. */
   nome: string;
   /** Slug do evento onde o sprite está — vai no link pra Home mostrar
-   *  "voltar pro evento" na ficha. */
-  slugEvento: string;
+   *  "voltar pro evento" na ficha. Sem ele (ex.: holofote), link simples. */
+  slugEvento?: string;
 };
 
 /** Sprite redondo na frente do nome, nas listas de estreias e encontros.
@@ -42,7 +42,7 @@ export function SpriteEvento({ especie, nome, slugEvento }: SpriteEventoProps) {
 
   return (
     <Link
-      href={`/?p=${especie.nomeEn}&evento=${slugEvento}`}
+      href={`/?p=${especie.nomeEn}${slugEvento ? `&evento=${slugEvento}` : ""}`}
       aria-label={`Ver ficha de ${nome}`}
       title="Ver ficha"
       className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-border bg-secondary transition hover:scale-110 hover:border-primary/60 focus-visible:outline-2 focus-visible:outline-primary"

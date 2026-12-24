@@ -1,6 +1,7 @@
 import { PageContainer } from "@/components/layout/PageContainer";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { RotinaSemanal } from "@/components/eventos/RotinaSemanal";
+import { HolofoteSemana } from "@/components/eventos/HolofoteSemana";
 import { EventosView } from "@/components/eventos/EventosView";
 import { listarEventos } from "@/data/eventos";
 import { miniaturasEvento } from "@/services/eventos/miniaturasEvento";
@@ -32,6 +33,8 @@ export default function EventosPage() {
         />
 
         <EventosView eventos={eventos} hojeISO={agora.toISOString()} />
+
+        <HolofoteSemana agora={agora} />
 
         <RotinaSemanal />
       </div>
