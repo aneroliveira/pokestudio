@@ -36,13 +36,15 @@ const YOUTUBE = [{ nome: "Mestre Yodoh", canal: "UCfE7b7kqR5W8XSEvdfrnciw" }];
  *  semanal ou coisa fora do escopo do calendário. Horas de Reide já entram
  *  junto da rotação em `raid-battles`. */
 const TIPOS_IGNORADOS = new Set([
-  "pokemon-spotlight-hour",
   "max-mondays",
   "go-battle-league",
   "twitch-drops",
   "season",
   "raid-hour",
 ]);
+
+/** Holofotes têm seção própria no site (data/eventos/holofotes.ts). */
+const TIPO_HOLOFOTE = "pokemon-spotlight-hour";
 
 /** Quantos IDs guardar por lista — o suficiente pra cobrir o que as fontes
  *  mostram de uma vez (a página do blog lista ~30 posts, o RSS ~15). */
@@ -115,6 +117,9 @@ async function vigiarScrapedDuck(estado) {
     atual[evento.eventID] = assinatura;
 
     if (!anterior) continue;
+    // Primeira rodada vigiando holofotes: só registra os que já estavam na
+    // lista (já cadastrados no site), senão viriam todos como novos.
+    if (evento.eventType === TIPO_HOLOFOTE && !estado.vigiaHolofotes) continue;
     const antes = anterior[evento.eventID];
     if (antes === assinatura) continue;
 
@@ -126,6 +131,7 @@ async function vigiarScrapedDuck(estado) {
   // Guarda também o que já estava no estado e saiu da lista agora (ex.:
   // encerrou) — se voltar, não conta como novo.
   estado.scrapedduck = { ...(anterior ?? {}), ...atual };
+  estado.vigiaHolofotes = true;
   return avisos;
 }
 
