@@ -497,9 +497,59 @@
   ],
   "estadoPorTipo": [
     {
+      "tipo": "Electric",
+      "status": "buraco",
+      "titular": "Regieleki 1563 — depois da MT",
+      "etiqueta": "RAID-ELETRICO",
+      "reservas": [
+        "Electrode 2009 (100%, fraco em reide)",
+        "Jolteon 1965",
+        "Zapdos 1495",
+        "Raikou 1452"
+      ],
+      "falta": "Trocar o golpe do Regieleki para Troca Elétrica e fortalecer. Para caçar: Raichu (tem Mega X e Y), Thundurus Therian ou Zeraora."
+    },
+    {
+      "tipo": "Bug",
+      "status": "magro",
+      "titular": "Heracross 2683 → Scizor 2145 → Escavalier 2146 (100%)",
+      "etiqueta": "RAID-INSETO",
+      "reservas": [
+        "Heracross 2364",
+        "Yanmega 2056",
+        "Pinsir 1582",
+        "Venomoth 1487 (100%)",
+        "Vikavolt 1110"
+      ],
+      "falta": "Usar a Mega do Heracross, com Cortador de Fúria + Megachifre. Para caçar: Beedrill e Pinsir, os dois com Mega."
+    },
+    {
+      "tipo": "Poison",
+      "status": "magro",
+      "titular": "Gengar 2049, só com Bomba de Lodo",
+      "falta": "Fortalecer o Gengar sortudo, que serve também para Fantasma. Para caçar: Victreebel (tem Mega) ou Eternatus.",
+      "reservas": [
+        "Golbat 1581 (100%, evolui para Crobat)",
+        "Venomoth 1487 (100%)"
+      ]
+    },
+    {
+      "tipo": "Grass",
+      "status": "subnivelado",
+      "titular": "Chesnaught 2533 → Venusaur 2720 (100%)",
+      "etiqueta": "RAID-PLANTA",
+      "reservas": [
+        "Roserade 2667",
+        "Sceptile 1937 / 1908 (a espécie tem Mega — a melhor de Planta)",
+        "Torterra 2695",
+        "Rillaboom 2026"
+      ],
+      "falta": "Não precisa caçar: é subir o Chesnaught sortudo, base da melhor Mega de Planta do ranking."
+    },
+    {
       "tipo": "Psychic",
       "status": "excelente",
-      "titular": "Mewtwo X 4724 → Espeon 3090 → Mewtwo Y 2387",
+      "titular": "Mewtwo X 4724 (100%) → Espeon 3090 → Mewtwo Y 2387 (100%)",
       "etiqueta": "RAID-PSIQUICO",
       "reservas": [
         "Alakazam 2741 (a espécie tem Mega)",
@@ -510,7 +560,7 @@
     {
       "tipo": "Dark",
       "status": "excelente",
-      "titular": "Hydreigon 3764",
+      "titular": "Hydreigon 3764 → Hydreigon 3671 (100%) → Hydreigon 3625 (100%)",
       "etiqueta": "RAID-SOMBRIO",
       "reservas": [
         "Hydreigon 3474",
@@ -522,19 +572,34 @@
     {
       "tipo": "Fighting",
       "status": "excelente",
-      "titular": "Mewtwo X (Mega X) → Heracross 2683 → Terrakion 2332",
+      "titular": "Mewtwo X 4724 (100%, Mega X) → Conkeldurr 3552 (100%) → Blaziken 2827 (100%)",
       "etiqueta": "RAID-LUTADOR",
       "reservas": [
-        "Blaziken 2512 (a espécie tem Mega)",
+        "Heracross 2683",
+        "Annihilape 2334 (100%)",
+        "Terrakion 2332",
+        "Hariyama 2263 (100%)",
         "Buzzwole 2451",
         "Machamp 2165",
         "Lucario 1471"
       ]
     },
     {
+      "tipo": "Steel",
+      "status": "excelente",
+      "titular": "Zacian Espada Coroada 3556 (100%) → Metagross 3390",
+      "etiqueta": "RAID-ACO",
+      "reservas": [
+        "Aggron 3173 (100%)",
+        "Bisharp 2431",
+        "Dialga 2283",
+        "Scizor 2145"
+      ]
+    },
+    {
       "tipo": "Ground",
       "status": "pronto",
-      "titular": "Rhyperior 3653 → Garchomp 2915",
+      "titular": "Rhyperior 3733 (100%) → Garchomp 2915",
       "etiqueta": "RAID-TERRESTRE",
       "reservas": [
         "Groudon 2885",
@@ -545,12 +610,13 @@
     {
       "tipo": "Dragon",
       "status": "pronto",
-      "titular": "Salamence 3671",
+      "titular": "Salamence 3671 → Goodra 3455 (100%)",
       "etiqueta": "RAID-DRAGAO",
       "reservas": [
+        "Kyurem Branco 3289 (100%)",
+        "Garchomp 2915",
         "Baxcalibur 2907",
-        "Palkia 2691 (Origem)",
-        "Garchomp 2915"
+        "Palkia 2691 (Origem)"
       ]
     },
     {
@@ -559,6 +625,8 @@
       "titular": "Tyranitar 3285",
       "etiqueta": "RAID-PEDRA",
       "reservas": [
+        "Rhyperior 3733 (100%, com Derrubada)",
+        "Aggron 3173 (100%)",
         "Gigalith 2052",
         "Rhydon 1786"
       ]
@@ -566,108 +634,72 @@
     {
       "tipo": "Fire",
       "status": "pronto",
-      "titular": "Chandelure 3175",
+      "titular": "Chandelure 3289 (100%) → Blaziken 2827 (100%)",
       "etiqueta": "RAID-FOGO",
       "reservas": [
         "Delphox 2757",
-        "Blaziken 2512",
+        "Arcanine 2662 (100%)",
+        "Infernape 2626 (100%)",
         "Entei 2211",
-        "Ceruledge 1791"
-      ]
-    },
-    {
-      "tipo": "Steel",
-      "status": "ok",
-      "titular": "Metagross 3390 (modo Aço)",
-      "etiqueta": "RAID-ACO",
-      "reservas": [
-        "Dialga 2283",
-        "Bisharp 2431",
-        "Scizor 2145"
+        "Ceruledge 1791",
+        "Charizard 1362 (100%, tem Mega)"
       ]
     },
     {
       "tipo": "Water",
       "status": "ok",
-      "titular": "Gyarados 3246 → Kyogre 2798",
+      "titular": "Gyarados 3246 (100%) → Kyogre 2798",
       "etiqueta": "RAID-AGUA",
       "reservas": [
         "Greninja 2826",
-        "Swampert 2358"
+        "Empoleon 2735 (100%)",
+        "Swampert 2358",
+        "Mudkip 483 (100%, base da Mega Swampert)"
+      ]
+    },
+    {
+      "tipo": "Ice",
+      "status": "ok",
+      "titular": "Kyurem Branco 3289 (100%) → Baxcalibur 2907",
+      "etiqueta": "RAID-GELO",
+      "reservas": [
+        "Cetitan 2375",
+        "Mamoswine 2096",
+        "Crabominable 2540"
       ]
     },
     {
       "tipo": "Fairy",
-      "status": "subnivelado",
-      "titular": "Enamorus 2387 → Togekiss 2328 → Gardevoir 2298",
+      "status": "ok",
+      "titular": "Zacian Espada Coroada 3556 (100%, com Jogo Duro) → Enamorus 2387",
       "etiqueta": "RAID-FADA",
       "reservas": [
-        "Zacian 2628",
+        "Florges 2588 (100%)",
+        "Tinkaton 2469 (100%)",
+        "Togekiss 2328",
+        "Gardevoir 2298",
         "Tapu Lele 1968"
       ]
     },
     {
       "tipo": "Ghost",
-      "status": "subnivelado",
-      "titular": "Lunala 2289 → Gengar 2049",
+      "status": "ok",
+      "titular": "Chandelure 3289 (100%, com Feitiço + Bola Sombria) → Lunala 2289",
       "etiqueta": "RAID-FANTASMA",
       "reservas": [
+        "Gengar 2049",
         "Giratina 2310 (Origem, sombrosa)",
-        "Drifblim 2427",
+        "Drifblim 2427 (100%)",
         "Golurk 2116"
       ]
     },
     {
-      "tipo": "Ice",
-      "status": "magro",
-      "titular": "Baxcalibur 2907 → Cetitan 2375 → Mamoswine 2096",
-      "etiqueta": "RAID-GELO",
-      "reservas": [
-        "Kyurem ×7 (bloqueados)",
-        "Crabominable 2540"
-      ]
-    },
-    {
-      "tipo": "Grass",
-      "status": "baixa",
-      "titular": "Chesnaught 2533 → Venusaur 2720",
-      "etiqueta": "RAID-PLANTA",
-      "reservas": [
-        "Roserade 2667",
-        "Sceptile 1937 / 1908 (a espécie tem Mega — a melhor de Planta)",
-        "Torterra 2695",
-        "Rillaboom 2026"
-      ]
-    },
-    {
-      "tipo": "Bug",
-      "status": "baixa",
-      "titular": "Heracross 2364 → Scizor 2145",
-      "etiqueta": "RAID-INSETO",
-      "reservas": [
-        "Yanmega 2056",
-        "Pinsir 1582",
-        "Vikavolt 1110"
-      ]
-    },
-    {
       "tipo": "Flying",
-      "status": "baixa",
-      "titular": "Braviary 1732",
+      "status": "ok",
+      "titular": "Staraptor 3156 (100%) → Braviary 1732",
       "etiqueta": "RAID-VOADOR",
       "reservas": [
         "Honchkrow 2161"
-      ]
-    },
-    {
-      "tipo": "Electric",
-      "status": "buraco",
-      "titular": "Regieleki 1563 — depois da MT",
-      "etiqueta": "RAID-ELETRICO",
-      "reservas": [
-        "Jolteon 1965",
-        "Zapdos 1495",
-        "Raikou 1452"
       ]
     }
   ],
@@ -1325,43 +1357,49 @@
     {
       "id": "passo-v2-1",
       "titulo": "Regieleki: trocar para Troca Elétrica",
-      "detalhe": "Uma MT rápida comum, de 102 disponíveis. Triplica o dano do golpe rápido.",
+      "detalhe": "Uma MT rápida comum. Triplica o dano do golpe rápido e é o primeiro passo para fechar o Elétrico.",
       "concluido": false
     },
     {
       "id": "passo-v2-2",
       "titulo": "Fortalecer o Regieleki",
-      "detalhe": "Fecha o único buraco de tipo que restou.",
+      "detalhe": "Elétrico continua sendo o maior buraco da coleção.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-1",
+      "titulo": "Heracross: preparar para a Mega",
+      "detalhe": "Inseto. Precisa de Cortador de Fúria + Megachifre.",
       "concluido": false
     },
     {
       "id": "passo-v2-3",
       "titulo": "Gengar sortudo",
-      "detalhe": "Metade da poeira. Fantasma está sub-nivelado.",
+      "detalhe": "Metade da poeira. Com Bomba de Lodo cobre Venenoso; com Bola Sombria, Fantasma.",
       "concluido": false
     },
     {
-      "id": "passo-v2-4",
-      "titulo": "Gardevoir sortudo",
-      "detalhe": "Metade da poeira. Fada está sub-nivelada.",
+      "id": "passo-v3-2",
+      "titulo": "Chesnaught sortudo",
+      "detalhe": "Planta. Metade da poeira, com Chicote de Vinha.",
       "concluido": false
     },
     {
-      "id": "passo-v2-5",
-      "titulo": "Limpar duplicatas de lendário",
-      "detalhe": "138 lendários. É daqui que sai o doce XL, que virou o gargalo.",
+      "id": "passo-v3-3",
+      "titulo": "Fortalecer o Kyurem Branco 100%",
+      "detalhe": "Nível 25. Conferir antes se tem Queimadura de Gelo.",
       "concluido": false
     },
     {
-      "id": "passo-v2-6",
-      "titulo": "Roserade",
-      "detalhe": "Planta tem titular único, sem segunda opção real.",
+      "id": "passo-v3-4",
+      "titulo": "Fortalecer o Zacian Espada Coroada 100%",
+      "detalhe": "Nível 25. Serve para Aço e Fada.",
       "concluido": false
     },
     {
-      "id": "passo-v2-7",
-      "titulo": "Baxcalibur",
-      "detalhe": "Segura o Gelo enquanto o Kyurem não funde.",
+      "id": "passo-v3-5",
+      "titulo": "Fortalecer o Mewtwo Y 100%",
+      "detalhe": "Nível 20. A Mega Y é a nº 1 de Psíquico no ranking.",
       "concluido": false
     },
     {
@@ -1371,15 +1409,15 @@
       "concluido": false
     },
     {
-      "id": "passo-v2-9",
-      "titulo": "Estudar as 6 MTs Elite",
-      "detalhe": "Decisão parada por opção. Reservar 1 para o Glaciar do Kyurem.",
+      "id": "passo-v2-5",
+      "titulo": "Limpar duplicatas de lendário",
+      "detalhe": "138 lendários. É daqui que sai o doce XL, que virou o gargalo.",
       "concluido": false
     },
     {
-      "id": "passo-v2-10",
-      "titulo": "Lucario sortudo",
-      "detalhe": "Sem pressa: Lutador já está bem servido.",
+      "id": "passo-v2-9",
+      "titulo": "Estudar as 6 MTs Elite",
+      "detalhe": "Decisão parada por opção. Reservar 1 para o Glaciar do Kyurem.",
       "concluido": false
     }
   ],
@@ -1387,14 +1425,6 @@
     {
       "titulo": "Black Kyurem",
       "motivo": "505 / 1.000 de Energia Voltaica"
-    },
-    {
-      "titulo": "White Kyurem",
-      "motivo": "355 / 1.000 de Energia Incandescente"
-    },
-    {
-      "titulo": "Zacian → forma Coroada",
-      "motivo": "0 de 1.000 de Energia Espada Coroada"
     },
     {
       "titulo": "Metagross → mega",
@@ -1779,8 +1809,8 @@
       {
         "pokemon": "Zacian",
         "parece": "Fada",
-        "ehNaVerdade": "fraco",
-        "motivo": "Sem golpe rápido de Fada"
+        "ehNaVerdade": "Aço",
+        "motivo": "Sem golpe rápido de Fada. Coroado, é o nº 1 de Aço e, com Jogo Duro, o nº 2 de Fada"
       },
       {
         "pokemon": "Ceruledge",
@@ -1886,5 +1916,5 @@
       "descricao": "Limpeza em massa."
     }
   ],
-  "diagnostico": "O problema deixou de ser moveset e virou fila. A bolsa passou de quatro titulares acima de 2.900 para dez, o Sombrio saiu do vermelho sozinho e a poeira quase dobrou. Sobra recurso e falta ordem — tanto que o último buraco de tipo, o Elétrico, se resolve com uma MT comum de 102 que estão paradas na bolsa desde sempre."
+  "diagnostico": "Os 100% fecharam quase todos os buracos: Gelo com o Kyurem Branco, Fada e Aço com o Zacian Coroado, Voador com o Staraptor e Fantasma com o Chandelure. Restam quatro tipos. Elétrico, Inseto e Venenoso ainda precisam de um titular forte; Planta já tem o seu, só falta fortalecer."
 }

@@ -151,10 +151,13 @@ export function PlanoView() {
             <strong className="font-semibold text-foreground">
               {formatarData(plano.meta.data)}
             </strong>{" "}
-            · {plano.meta.tiposVarridos} tipos varridos
+            · atualizada com os 100% em{" "}
+            <strong className="font-semibold text-foreground">
+              {formatarData(plano.hundos.data)}
+            </strong>
           </span>
           <span className="text-muted-foreground">
-            Poeira estelar:{" "}
+            Poeira estelar em {formatarData(plano.meta.data)}:{" "}
             <strong className="font-semibold text-foreground">
               {plano.meta.poeiraEstelar.toLocaleString("pt-BR")}
             </strong>
@@ -221,8 +224,10 @@ export function PlanoView() {
             <div className="space-y-6">
               <Card>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  A varredura completa, bloco a bloco. Toque em qualquer
-                  Pokémon para abrir o card dele na busca.
+                  O retrato da bolsa em {formatarData(plano.meta.data)}, bloco a
+                  bloco. O que vale hoje está em “Ordem de execução” e “Estado
+                  por tipo”. Toque em qualquer Pokémon para abrir o card dele
+                  na busca.
                 </p>
               </Card>
 

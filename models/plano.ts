@@ -87,6 +87,8 @@ export interface EstadoTipo {
   tipo: TipoPokemon;
   status: StatusTipo;
   titular: string;
+  /** O que fazer ou caçar. Presente só nos tipos que ainda precisam de reforço. */
+  falta?: string;
   /** Ausente quando o tipo não recebe etiqueta (ex.: Psíquico, por opção). */
   etiqueta?: string;
   reservas?: string[];
