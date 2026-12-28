@@ -271,10 +271,10 @@
           "nome": "Magnezone",
           "pc": 3165,
           "cobre": [
-            "Electric"
+            "Steel"
           ],
-          "nota": "Tapa o buraco Elétrico hoje, se tiver Faísca ou Troca Elétrica + Ataque Selvagem.",
-          "status": "Conferir golpes e etiquetar"
+          "nota": "Som de Metal + Bomba Ímã: hoje ataca de Aço. Trocar os dois golpes para virar Elétrico.",
+          "status": "MT rápida e carregada"
         },
         {
           "numero": "#398",
@@ -302,8 +302,9 @@
           "cobre": [
             "Bug"
           ],
-          "nota": "Você tem seis entre 2.792 e 3.011. Para Inseto: Cortador de Fúria + Tesoura X.",
-          "status": "Conferir golpes e etiquetar"
+          "nota": "Cortador de Fúria + Tesoura X, moveset certo de Inseto. Há mais cinco Scizor acima de 2.790.",
+          "status": "Pronto. Conferir a etiqueta",
+          "etiqueta": "RAID-INSETO"
         },
         {
           "numero": "#282",
@@ -349,18 +350,21 @@
         },
         {
           "pokemon": "Magnezone",
-          "rapido": "Faísca ou Troca Elétrica",
-          "carregado": "Ataque Selvagem"
+          "rapido": "Troca Elétrica ou Faísca",
+          "carregado": "Ataque Selvagem",
+          "observacao": "Hoje está com Som de Metal + Bomba Ímã, os dois de Aço."
         },
         {
           "pokemon": "Scizor (Inseto)",
           "rapido": "Cortador de Fúria",
-          "carregado": "Tesoura X"
+          "carregado": "Tesoura X",
+          "observacao": "Já está assim."
         },
         {
           "pokemon": "Roserade (Venenoso)",
           "rapido": "Golpe Envenenado",
-          "carregado": "Bomba de Lodo"
+          "carregado": "Bomba de Lodo",
+          "observacao": "Já tem Bomba de Lodo. Falta trocar a Folha Navalha."
         },
         {
           "pokemon": "Gengar",
@@ -561,7 +565,7 @@
     {
       "tipo": "Electric",
       "status": "subnivelado",
-      "titular": "Magnezone 3165 → Regieleki (Troca Elétrica + Trovão)",
+      "titular": "Regieleki (Troca Elétrica + Trovão) → Magnezone 3165, depois das MTs",
       "etiqueta": "RAID-ELETRICO",
       "reservas": [
         "Electrode 2009 (100%, fraco em reide)",
@@ -569,27 +573,13 @@
         "Zapdos 1495",
         "Raikou 1452"
       ],
-      "falta": "Doce de Regieleki: tem 17 e precisa de ~220 até o nível 40. Enquanto isso, conferir se o Magnezone tem Faísca ou Troca Elétrica + Ataque Selvagem."
-    },
-    {
-      "tipo": "Bug",
-      "status": "magro",
-      "titular": "Scizor 3011 → Heracross 2683",
-      "etiqueta": "RAID-INSETO",
-      "reservas": [
-        "Scizor 2996",
-        "Scizor 2993 (shiny)",
-        "Escavalier 2146 (100%)",
-        "Yanmega 2056",
-        "Pinsir 1582"
-      ],
-      "falta": "Deixar um dos seis Scizor com Cortador de Fúria + Tesoura X. O teto é a Mega Heracross, mas falta Mega Energia (0 de 200) e o golpe rápido de Inseto."
+      "falta": "Magnezone: uma MT rápida resolve, porque os outros golpes rápidos dele são todos Elétricos; no carregado, o alvo é Ataque Selvagem. Regieleki: tem 17 doces e precisa de ~220 até o nível 40."
     },
     {
       "tipo": "Poison",
       "status": "magro",
-      "titular": "Roserade 2667, com Golpe Envenenado + Bomba de Lodo",
-      "falta": "Conferir os golpes do Roserade e abrir o segundo ataque do Gengar atrás de Bomba de Lodo. A Mega Gengar é a nº 2 de Venenoso.",
+      "titular": "Roserade 2667 (já tem Bomba de Lodo)",
+      "falta": "Roserade: trocar Folha Navalha por Golpe Envenenado ou Ferrão Venenoso com MT rápida. Depois, Bomba de Lodo no Gengar: a Mega Gengar é a nº 2 de Venenoso.",
       "reservas": [
         "Gengar 1612 (sortudo)",
         "Golbat 1581 (100%)",
@@ -772,6 +762,19 @@
       "etiqueta": "RAID-VOADOR",
       "reservas": [
         "Honchkrow 2161"
+      ]
+    },
+    {
+      "tipo": "Bug",
+      "status": "ok",
+      "titular": "Scizor 3011 (Cortador de Fúria + Tesoura X) → Heracross 2683 (com Megachifre)",
+      "etiqueta": "RAID-INSETO",
+      "reservas": [
+        "Scizor 2996",
+        "Scizor 2993 (shiny)",
+        "Escavalier 2146 (100%)",
+        "Yanmega 2056",
+        "Pinsir 1582"
       ]
     }
   ],
@@ -1451,9 +1454,15 @@
       "concluido": false
     },
     {
-      "id": "passo-v3-8",
-      "titulo": "Conferir os golpes de Magnezone, Scizor e Roserade",
-      "detalhe": "Se estiverem certos, já cobrem Elétrico, Inseto e Venenoso. Etiquetar na hora.",
+      "id": "passo-v3-10",
+      "titulo": "Magnezone: trocar os dois golpes",
+      "detalhe": "Elétrico. No rápido, qualquer MT serve; no carregado, repetir até sair Ataque Selvagem.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-11",
+      "titulo": "Roserade: trocar o golpe rápido",
+      "detalhe": "Venenoso. Sai Folha Navalha, entra Golpe Envenenado ou Ferrão Venenoso. Bomba de Lodo já está certa.",
       "concluido": false
     },
     {
