@@ -49,7 +49,10 @@ export function MainHeader() {
       "bg-background/80",
       scrolled ? "shadow-sm" : "",
     )}>
-      <div className="mx-auto flex max-w-3xl items-center justify-between gap-2 px-4 py-3">
+      {/* Mesma medida do conteúdo (max-w-4xl dentro do px-6 do
+          PageContainer): 56rem + 2 × 1.5rem. Assim a Pokébola começa na
+          mesma linha do título da página. */}
+      <div className="mx-auto flex max-w-[59rem] items-center justify-between gap-2 px-6 py-3">
         {/* Os links ficam sempre à mostra, inclusive no celular — o menu
             sanduíche pedia dois toques pra trocar de página. Com 4 itens
             curtos cabe numa linha; se a tela for estreita demais, a faixa
