@@ -73,7 +73,7 @@ export function ExemplarRow({ exemplar }: ExemplarRowProps) {
           <p className="text-lg font-bold leading-tight">{pc}</p>
         )}
         {status && (
-          <p className="mt-0.5 max-w-[9rem] text-xs leading-snug text-muted-foreground">
+          <p className="mt-0.5 max-w-[5.5rem] text-xs sm:max-w-[9rem] leading-snug text-muted-foreground">
             {status}
           </p>
         )}

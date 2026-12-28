@@ -2,10 +2,10 @@
   "meta": {
     "titulo": "Curadoria de Atacantes de Reide",
     "subtitulo": "Auditoria da bolsa inteira — o que fazer, e em que ordem.",
-    "data": "2026-08-31",
-    "tiposVarridos": 16,
-    "poeiraEstelar": 1230080,
-    "gargalo": "Doce XL de lendário e energia de fusão"
+    "data": "2026-12-28",
+    "tiposVarridos": 17,
+    "poeiraEstelar": 4325698,
+    "gargalo": "Doce de lendário (Regieleki 17, Zacian 86). Poeira sobra."
   },
   "blocos": [
     {
@@ -22,7 +22,7 @@
             "Fighting"
           ],
           "etiqueta": "RAID-LUTADOR",
-          "nota": "via Mega X"
+          "nota": "Via Mega X. Nível 50, pronto."
         },
         {
           "numero": "#150",
@@ -33,7 +33,7 @@
           "cobre": [
             "Psychic"
           ],
-          "nota": "via Mega Y"
+          "nota": "Via Mega Y, a nº 1 de Psíquico. Ainda no nível 20."
         },
         {
           "numero": "#150",
@@ -45,54 +45,41 @@
             "Psychic"
           ],
           "nota": "+20% de ataque. ⛔ Não purificar.",
-          "status": "o teto futuro da bolsa"
+          "status": "PC de 31/08"
+        },
+        {
+          "numero": "#150",
+          "nomeEn": "mewtwo",
+          "nome": "Mewtwo reserva",
+          "pc": 2910,
+          "cobre": [
+            "Psychic"
+          ]
         }
       ],
       "notas": [
-        "O Mewtwo X 4724 segue sendo o mais forte da bolsa, mas agora tem companhia: o sombroso 912 é a peça de maior potencial do acervo, mesmo com o PC baixo — sombroso soma +20% de ataque, e isso não se compra com poeira.",
-        "⚠️ Conferir se não inverteu: Mega Mewtwo X = Lutador, Mega Mewtwo Y = Psíquico. Logo o X recebe Contra-atacar + Explosão Focalizada; o Y recebe Confusão + Psíquico.",
+        "Mega Mewtwo X = Lutador, Mega Mewtwo Y = Psíquico. O X usa Contra-atacar + Explosão Focalizada; o Y usa Confusão + Psíquico.",
         "Mega Mewtwo Y ainda buffa aliados Psíquicos em 30%.",
-        "Guardar quatro: o X, o Y, o sombroso e um comum de bom IV. Com 138 lendários na bolsa, todo Mewtwo além desses quatro é doce."
+        "Com estes quatro, qualquer outro Mewtwo que não seja 100% é doce."
       ]
     },
     {
       "id": "bloco-1",
-      "titulo": "Bloco 1 — Uma MT comum, o maior ganho do plano",
-      "resumo": "O conserto mais barato desta auditoria, e o de maior impacto.",
+      "titulo": "Bloco 1 — Dá para fazer hoje",
+      "resumo": "Tem poeira, doce e energia para tudo aqui.",
       "exemplares": [
         {
-          "numero": "#894",
-          "nomeEn": "regieleki",
-          "nome": "Regieleki",
-          "pc": 1563,
+          "numero": "#646",
+          "spriteId": 10023,
+          "nomeEn": "kyurem",
+          "nome": "Kyurem Branco",
+          "detalhe": "IV 100%",
+          "pc": 3289,
           "cobre": [
-            "Electric"
+            "Ice"
           ],
-          "nota": "Trovoada de Choques (4 de dano) → Troca Elétrica (13 de dano)",
-          "status": "1 MT rápida comum · há 102 na bolsa"
-        }
-      ],
-      "notas": [
-        "Troca Elétrica dá mais de três vezes o dano do golpe rápido atual e está na lista comum — não consome MT Elite.",
-        "Feito isso, o Regieleki assume o Elétrico e o buraco mais antigo da bolsa fecha. O Ataque dele é o maior entre os Elétricos; o que faltava era o golpe.",
-        "Existe teto acima: Prisão Elétrica, 220 de dano, via MT Elite. Fica parado até a decisão sobre as MTs Elite.",
-        "Etiquetar como RAID-ELETRICO na hora da troca — senão ele não entra no fluxo de reide."
-      ]
-    },
-    {
-      "id": "bloco-2",
-      "titulo": "Bloco 2 — Fortalecer agora",
-      "resumo": "1.230.080 de poeira. Grosso modo, ~190k leva um exemplar do nível 20 ao 40 — metade se for sortudo.",
-      "exemplares": [
-        {
-          "numero": "#894",
-          "nomeEn": "regieleki",
-          "nome": "Regieleki",
-          "pc": 1563,
-          "cobre": [
-            "Electric"
-          ],
-          "nota": "Único buraco de tipo que restou. Trocar o golpe rápido antes de gastar poeira."
+          "nota": "Já tem Queimadura de Gelo. Do nível 25 ao 40: ~194 mil de poeira e 220 doces.",
+          "status": "Tem 497 doces e 522 GG"
         },
         {
           "numero": "#094",
@@ -103,74 +90,233 @@
           "cobre": [
             "Ghost"
           ],
-          "nota": "Metade da poeira. Mega Gengar é o melhor Fantasma do jogo."
+          "etiqueta": "RAID-FANTASMA",
+          "nota": "Feitiço + Bola Sombria. Até o nível 40: ~113 mil de poeira (metade, por ser sortudo) e 248 doces.",
+          "status": "Tem 709 doces"
+        },
+        {
+          "numero": "#094",
+          "nomeEn": "gengar",
+          "nome": "Mega Gengar",
+          "cobre": [
+            "Ghost",
+            "Poison"
+          ],
+          "nota": "Nunca foi megaevoluído. A primeira vez custa 200.",
+          "status": "Tem 665 de Mega Energia"
+        },
+        {
+          "numero": "#094",
+          "nomeEn": "gengar",
+          "nome": "Gengar: segundo ataque",
+          "cobre": [
+            "Poison"
+          ],
+          "nota": "50 mil de poeira e 50 doces. O golpe vem sorteado: o alvo é Bomba de Lodo."
+        },
+        {
+          "numero": "#888",
+          "spriteId": 10188,
+          "nomeEn": "zacian",
+          "nome": "Zacian Espada Coroada",
+          "detalhe": "IV 100%",
+          "pc": 3556,
+          "cobre": [
+            "Steel"
+          ],
+          "nota": "Está com Golpe de Ar, que é Voador. Trocar por Garra de Metal com MT rápida.",
+          "status": "Já tem Espada Colossal (200)"
+        }
+      ],
+      "notas": [
+        "O Kyurem pode ir até o nível 50: são mais 250 mil de poeira e 296 doces GG, e você tem os dois.",
+        "A MT rápida comum sorteia entre os golpes possíveis. No Zacian pode levar mais de uma até sair Garra de Metal.",
+        "Somando Kyurem e Gengar até o nível 40, são ~307 mil de poeira. Sobram mais de 4 milhões."
+      ]
+    },
+    {
+      "id": "bloco-2",
+      "titulo": "Bloco 2 — Falta doce, não poeira",
+      "resumo": "Os dois melhores lendários para subir estão travados em doce.",
+      "exemplares": [
+        {
+          "numero": "#894",
+          "nomeEn": "regieleki",
+          "nome": "Regieleki",
+          "detalhe": "pego em 09/12",
+          "cobre": [
+            "Electric"
+          ],
+          "nota": "Troca Elétrica + Trovão, moveset certo. Do nível 25 ao 40 pede ~220 doces.",
+          "status": "Tem 17 doces e 16 GG"
+        },
+        {
+          "numero": "#888",
+          "spriteId": 10188,
+          "nomeEn": "zacian",
+          "nome": "Zacian Espada Coroada",
+          "detalhe": "IV 100%",
+          "pc": 3556,
+          "cobre": [
+            "Steel",
+            "Fairy"
+          ],
+          "nota": "Do nível 25 ao 40 pede 220 doces. Jogo Duro, para Fada, é segundo ataque: mais 100.",
+          "status": "Tem 86 doces e 160 GG"
+        }
+      ],
+      "notas": [
+        "Zacian se resolve sozinho: cada Zacian repetido transferido vira doce. É o Bloco 5.",
+        "Regieleki: guardar os Doces Raros para ele e andar com ele de companheiro."
+      ]
+    },
+    {
+      "id": "bloco-3",
+      "titulo": "Bloco 3 — Titulares",
+      "exemplares": [
+        {
+          "numero": "#635",
+          "nomeEn": "hydreigon",
+          "nome": "Hydreigon",
+          "detalhe": "sortudo",
+          "pc": 3770,
+          "etiqueta": "RAID-SOMBRIO",
+          "nota": "Há mais oito acima de 3.300, dois deles 100%."
+        },
+        {
+          "numero": "#376",
+          "nomeEn": "metagross",
+          "nome": "Metagross",
+          "pc": 3821,
+          "etiqueta": "RAID-ACO",
+          "nota": "Conferir qual dos Metagross tem Soco Projétil + Meteoro Esmagador (era o sortudo 3390)."
+        },
+        {
+          "numero": "#464",
+          "nomeEn": "rhyperior",
+          "nome": "Rhyperior",
+          "detalhe": "IV 100%",
+          "pc": 3733,
+          "etiqueta": "RAID-TERRESTRE"
+        },
+        {
+          "numero": "#373",
+          "nomeEn": "salamence",
+          "nome": "Salamence",
+          "detalhe": "sortudo",
+          "pc": 3671,
+          "etiqueta": "RAID-DRAGAO"
+        },
+        {
+          "numero": "#445",
+          "nomeEn": "garchomp",
+          "nome": "Garchomp",
+          "detalhe": "sortudo",
+          "pc": 3611,
+          "cobre": [
+            "Ground",
+            "Dragon"
+          ],
+          "nota": "Novo. Base da Mega Garchomp."
+        },
+        {
+          "numero": "#534",
+          "nomeEn": "conkeldurr",
+          "nome": "Conkeldurr",
+          "detalhe": "IV 100%",
+          "pc": 3552,
+          "cobre": [
+            "Fighting"
+          ]
+        },
+        {
+          "numero": "#998",
+          "nomeEn": "baxcalibur",
+          "nome": "Baxcalibur",
+          "detalhe": "sortudo",
+          "pc": 3384,
+          "cobre": [
+            "Ice",
+            "Dragon"
+          ]
+        },
+        {
+          "numero": "#609",
+          "nomeEn": "chandelure",
+          "nome": "Chandelure",
+          "detalhe": "IV 100%",
+          "pc": 3289,
+          "etiqueta": "RAID-FOGO",
+          "nota": "Chama Furacão + Superaquecimento: é Fogo, não Fantasma. 2.500 de Mega Energia."
+        },
+        {
+          "numero": "#248",
+          "nomeEn": "tyranitar",
+          "nome": "Tyranitar",
+          "pc": 3285,
+          "etiqueta": "RAID-PEDRA",
+          "nota": "Há também um sortudo 3246."
+        },
+        {
+          "numero": "#130",
+          "nomeEn": "gyarados",
+          "nome": "Gyarados",
+          "detalhe": "IV 100%",
+          "pc": 3246,
+          "etiqueta": "RAID-AGUA"
+        },
+        {
+          "numero": "#462",
+          "nomeEn": "magnezone",
+          "nome": "Magnezone",
+          "pc": 3165,
+          "cobre": [
+            "Electric"
+          ],
+          "nota": "Tapa o buraco Elétrico hoje, se tiver Faísca ou Troca Elétrica + Ataque Selvagem.",
+          "status": "Conferir golpes e etiquetar"
+        },
+        {
+          "numero": "#398",
+          "nomeEn": "staraptor",
+          "nome": "Staraptor",
+          "detalhe": "IV 100%",
+          "pc": 3156,
+          "cobre": [
+            "Flying"
+          ]
+        },
+        {
+          "numero": "#196",
+          "nomeEn": "espeon",
+          "nome": "Espeon",
+          "detalhe": "sortudo",
+          "pc": 3090,
+          "etiqueta": "RAID-PSIQUICO"
+        },
+        {
+          "numero": "#212",
+          "nomeEn": "scizor",
+          "nome": "Scizor",
+          "pc": 3011,
+          "cobre": [
+            "Bug"
+          ],
+          "nota": "Você tem seis entre 2.792 e 3.011. Para Inseto: Cortador de Fúria + Tesoura X.",
+          "status": "Conferir golpes e etiquetar"
         },
         {
           "numero": "#282",
           "nomeEn": "gardevoir",
           "nome": "Gardevoir",
           "detalhe": "sortudo",
-          "pc": 2298,
-          "cobre": [
-            "Fairy"
-          ],
-          "nota": "Metade da poeira. Mega Gardevoir é Fada de topo."
-        },
-        {
-          "numero": "#652",
-          "nomeEn": "chesnaught",
-          "nome": "Chesnaught",
-          "detalhe": "sortudo",
-          "pc": 2533,
-          "cobre": [
-            "Grass",
-            "Fighting"
-          ],
-          "nota": "Base da Mega escolhida no Mega Ascensão (31/08). Sortudo, então metade da poeira."
-        },
-        {
-          "numero": "#998",
-          "nomeEn": "baxcalibur",
-          "nome": "Baxcalibur",
-          "pc": 2907,
-          "cobre": [
-            "Ice",
-            "Dragon"
-          ],
-          "nota": "Melhor Gelo não-lendário da bolsa, e segura o tipo enquanto o Kyurem não funde."
-        },
-        {
-          "numero": "#382",
-          "nomeEn": "kyogre",
-          "nome": "Kyogre",
-          "pc": 2798,
-          "cobre": [
-            "Water"
-          ],
-          "nota": "Já subiu de 2331 para 2798. Terminar o que começou."
-        },
-        {
-          "numero": "#448",
-          "nomeEn": "lucario",
-          "nome": "Lucario",
-          "detalhe": "sortudo",
-          "pc": 1471,
-          "cobre": [
-            "Fighting"
-          ],
-          "nota": "Sortudo e sub-nivelado. Sem pressa: Lutador já está bem servido."
-        },
-        {
-          "numero": "#383",
-          "nomeEn": "groudon",
-          "nome": "Groudon",
-          "detalhe": "shiny",
-          "pc": 2885,
-          "cobre": [
-            "Ground"
-          ],
-          "nota": "Upgrade opcional: o Rhyperior 3653 já resolve o Terrestre com doce comum."
+          "pc": 2836,
+          "etiqueta": "RAID-FADA",
+          "nota": "Subiu de 2298."
         }
+      ],
+      "notas": [
+        "Slaking 4373 e 4067 têm PC alto, mas não são bons atacantes de reide."
       ],
       "movesets": [
         {
@@ -184,10 +330,55 @@
           "carregado": "Psíquico"
         },
         {
+          "pokemon": "Kyurem Branco",
+          "rapido": "Sopro do Dragão",
+          "carregado": "Queimadura de Gelo",
+          "observacao": "É o que ele tem hoje. O ranking usa Presa de Gelo no rápido."
+        },
+        {
+          "pokemon": "Zacian Espada Coroada",
+          "rapido": "Garra de Metal",
+          "carregado": "Espada Colossal",
+          "observacao": "Hoje está com Golpe de Ar. Jogo Duro de segundo ataque cobre Fada."
+        },
+        {
           "pokemon": "Regieleki",
           "rapido": "Troca Elétrica",
           "carregado": "Trovão",
-          "observacao": "Prisão Elétrica (220) só via MT Elite."
+          "observacao": "Já está assim. Prisão Elétrica só via MT Elite."
+        },
+        {
+          "pokemon": "Magnezone",
+          "rapido": "Faísca ou Troca Elétrica",
+          "carregado": "Ataque Selvagem"
+        },
+        {
+          "pokemon": "Scizor (Inseto)",
+          "rapido": "Cortador de Fúria",
+          "carregado": "Tesoura X"
+        },
+        {
+          "pokemon": "Roserade (Venenoso)",
+          "rapido": "Golpe Envenenado",
+          "carregado": "Bomba de Lodo"
+        },
+        {
+          "pokemon": "Gengar",
+          "rapido": "Feitiço",
+          "carregado": "Bola Sombria",
+          "observacao": "Já está assim. Bomba de Lodo de segundo ataque cobre Venenoso."
+        },
+        {
+          "pokemon": "Chandelure",
+          "rapido": "Chama Furacão",
+          "carregado": "Superaquecimento",
+          "observacao": "Já está assim."
+        },
+        {
+          "pokemon": "Heracross",
+          "rapido": "Contra-atacar",
+          "carregado": "Corpo-a-corpo",
+          "observacao": "Já está assim, com Megachifre de segundo ataque. Para Inseto falta Cortador de Fúria."
         },
         {
           "pokemon": "Tyranitar",
@@ -198,11 +389,6 @@
           "pokemon": "Gardevoir",
           "rapido": "Encantar",
           "carregado": "Brilho Mágico"
-        },
-        {
-          "pokemon": "Gengar",
-          "rapido": "Assombro",
-          "carregado": "Bola Sombria"
         },
         {
           "pokemon": "Metagross (Aço)",
@@ -231,11 +417,6 @@
           "carregado": "Surfar"
         },
         {
-          "pokemon": "Heracross",
-          "rapido": "Contra-atacar",
-          "carregado": "Corpo-a-corpo"
-        },
-        {
           "pokemon": "Lucario",
           "rapido": "Contra-atacar",
           "carregado": "Aura Esfera"
@@ -253,102 +434,9 @@
         {
           "pokemon": "Chesnaught",
           "rapido": "Chicote de Vinha",
-          "carregado": "Bomba de Sementes",
-          "observacao": "Planta Mortal é o carregado de topo, mas é golpe de evento/Elite."
+          "carregado": "Raio Solar",
+          "observacao": "Planta Mortal é o melhor, mas só em evento ou com MT Elite."
         }
-      ],
-      "notas": [
-        "A ordem acima é por buraco de cobertura, não por PC. Regieleki primeiro porque é o único tipo sem titular; Groudon por último porque o Terrestre já está resolvido.",
-        "Sortudo custa metade — por isso Gengar e Gardevoir sobem antes de alvos com PC maior.",
-        "Os alvos de moveset acima valem conferência na tela de troca de golpe antes de gastar MT. A Garra de Metal do Metagross virou lição justamente por isso.",
-        "Planta trocou de alvo: era o Roserade 2667, virou o Chesnaught 2533. Motivo — o Roserade não aparece no top 5 de atacantes de Planta, e o Chesnaught serve nos dois papéis: atacante e base da mega escolhida no evento.",
-        "Sobre a Mega Chesnaught: ela lidera rankings que pesam sobrevivência (TDO 749,9), mas em DPS puro a Mega Sceptile passa na frente (~31,5). A vantagem concreta dela é ser a única mega que resiste aos três tipos contra os quais se usa Planta — Água, Pedra e Terrestre."
-      ]
-    },
-    {
-      "id": "bloco-3",
-      "titulo": "Bloco 3 — Prontos, não mexer",
-      "exemplares": [
-        {
-          "numero": "#150",
-          "nomeEn": "mewtwo",
-          "nome": "Mewtwo X",
-          "pc": 4724,
-          "etiqueta": "RAID-LUTADOR"
-        },
-        {
-          "numero": "#635",
-          "nomeEn": "hydreigon",
-          "nome": "Hydreigon",
-          "pc": 3764,
-          "etiqueta": "RAID-SOMBRIO",
-          "nota": "Subiu de 2732 — o Sombrio saiu do vermelho sozinho."
-        },
-        {
-          "numero": "#373",
-          "nomeEn": "salamence",
-          "nome": "Salamence",
-          "detalhe": "sortudo",
-          "pc": 3671,
-          "etiqueta": "RAID-DRAGAO"
-        },
-        {
-          "numero": "#464",
-          "nomeEn": "rhyperior",
-          "nome": "Rhyperior",
-          "pc": 3653,
-          "etiqueta": "RAID-TERRESTRE",
-          "nota": "Tapa de Lama + Terremoto"
-        },
-        {
-          "numero": "#376",
-          "nomeEn": "metagross",
-          "nome": "Metagross",
-          "detalhe": "sortudo",
-          "pc": 3390,
-          "etiqueta": "RAID-ACO",
-          "nota": "Soco Projétil + Meteoro Esmagador (legado)"
-        },
-        {
-          "numero": "#248",
-          "nomeEn": "tyranitar",
-          "nome": "Tyranitar",
-          "detalhe": "sortudo · shiny",
-          "pc": 3285,
-          "etiqueta": "RAID-PEDRA"
-        },
-        {
-          "numero": "#130",
-          "nomeEn": "gyarados",
-          "nome": "Gyarados",
-          "pc": 3246,
-          "etiqueta": "RAID-AGUA"
-        },
-        {
-          "numero": "#609",
-          "nomeEn": "chandelure",
-          "nome": "Chandelure",
-          "pc": 3175,
-          "etiqueta": "RAID-FOGO"
-        },
-        {
-          "numero": "#196",
-          "nomeEn": "espeon",
-          "nome": "Espeon",
-          "detalhe": "sortudo",
-          "pc": 3090,
-          "etiqueta": "RAID-PSIQUICO"
-        },
-        {
-          "numero": "#445",
-          "nomeEn": "garchomp",
-          "nome": "Garchomp",
-          "pc": 2915,
-          "etiqueta": "RAID-TERRESTRE"
-        }
-      ],
-      "notas": [
-        "Dez titulares acima de 2.900. Na auditoria de agosto eram quatro — é a mudança mais visível da bolsa."
       ]
     },
     {
@@ -356,150 +444,124 @@
       "titulo": "Bloco 4 — Aguardando recurso",
       "exemplares": [
         {
+          "numero": "#214",
+          "nomeEn": "heracross",
+          "nome": "Mega Heracross",
+          "pc": 2683,
+          "cobre": [
+            "Bug"
+          ],
+          "nota": "Primeira megaevolução pede 200.",
+          "status": "0 de Mega Energia"
+        },
+        {
           "numero": "#646",
+          "spriteId": 10022,
           "nomeEn": "kyurem",
-          "nome": "Kyurem",
-          "detalhe": "×7",
-          "nota": "Black: 505/1.000 de Energia Voltaica. White: 355/1.000 de Incandescente."
+          "nome": "Kyurem Preto",
+          "cobre": [
+            "Dragon"
+          ],
+          "nota": "505 de 1.000 de Energia Voltaica.",
+          "status": "Número de 31/08"
         },
         {
           "numero": "#644",
           "nomeEn": "zekrom",
           "nome": "Zekrom",
           "pc": 2250,
-          "nota": "⛔ NÃO fortalecer — reservado p/ Black Kyurem"
-        },
-        {
-          "numero": "#643",
-          "nomeEn": "reshiram",
-          "nome": "Reshiram",
-          "pc": 2245,
-          "nota": "⛔ NÃO fortalecer — reservado p/ White Kyurem"
-        },
-        {
-          "numero": "#888",
-          "nomeEn": "zacian",
-          "nome": "Zacian",
-          "pc": 2628,
-          "nota": "Forma Coroada exige 1.000 de Energia Espada Coroada — tem 0."
+          "nota": "⛔ Não transferir: é a outra metade do Kyurem Preto.",
+          "status": "PC de 31/08"
         },
         {
           "numero": "#376",
           "nomeEn": "metagross",
-          "nome": "Metagross",
-          "detalhe": "mega",
-          "nota": "0 de Mega Energia. Sem rotação de reide, não destrava."
+          "nome": "Mega Metagross",
+          "cobre": [
+            "Steel"
+          ],
+          "status": "0 de Mega Energia em 31/08"
         }
-      ],
-      "notas": [
-        "O Black Kyurem passou da metade do caminho (505/1.000). Deixou de ser sonho distante e virou meta de médio prazo — é o bloqueio mais próximo de cair.",
-        "Energia de Fusão vem de derrotar Zekrom (voltaica) e Reshiram (incandescente) em reide. Não acumula sozinha: ficar de olho na rotação de chefes.",
-        "Energia Espada Coroada vem de derrotar Zacian Espada Coroada em reide — não é a Espada Enferrujada."
       ],
       "subsecoes": [
         {
-          "titulo": "Regras da fusão do Kyurem",
+          "titulo": "Regras da fusão do Kyurem Preto",
           "itens": [
-            "Kyurem precisa saber Glaciar ANTES de fundir, senão não aprende Queimadura Gélida (White) nem Choque Congelante (Black).",
-            "Glaciar só via MT Carregada Elite, durante eventos específicos. Com 6 MTs Elite na bolsa, isso deixou de ser sacrifício.",
-            "A forma fundida herda IV, nível e status brilhante do Kyurem.",
-            "Logo: usar o melhor Kyurem e o pior Reshiram/Zekrom.",
-            "White Kyurem = melhor Gelo do jogo. Black Kyurem = melhor Dragão não-mega."
+            "O Kyurem precisa saber Glaciar antes de fundir, para aprender Choque Congelante.",
+            "Glaciar só com MT Elite carregada ou em evento.",
+            "A forma fundida herda IV, nível e brilho do Kyurem: usar o melhor Kyurem e o pior Zekrom."
           ]
         },
         {
-          "titulo": "As 6 MTs Elite carregadas — decisão parada por opção",
+          "titulo": "MTs Elite carregadas (eram 6 em 31/08)",
           "itens": [
-            "Reservar 1 obrigatoriamente para o Glaciar no Kyurem, antes da fusão.",
-            "Candidato forte: Mewtwo sombroso → Impacto Psíquico. Sombroso com Impacto Psíquico é dos melhores atacantes não-mega que existem.",
-            "Candidato forte: Giratina Origem → Sombra Forçada. Resolveria o Fantasma, sub-nivelado desde a primeira auditoria.",
-            "Candidato de teto: Regieleki → Prisão Elétrica (220 de dano).",
-            "⚠️ Antes de gastar qualquer uma, abrir a tela de troca de golpe do exemplar e confirmar que o golpe aparece na lista de MT Elite."
+            "Reservar 1 para o Glaciar do Kyurem Preto.",
+            "Mewtwo sombroso → Golpe Psíquico.",
+            "Regieleki → Prisão Elétrica.",
+            "Giratina Origem → Sombra Forçada.",
+            "Antes de gastar, abrir a troca de golpe e confirmar que ele aparece na lista."
           ]
         }
       ]
     },
     {
       "id": "bloco-5",
-      "titulo": "Bloco 5 — Limpar duplicatas de lendário",
-      "resumo": "138 lendários na bolsa. Doce XL de lendário virou o gargalo — é daqui que ele sai.",
+      "titulo": "Bloco 5 — Limpar lendários repetidos",
+      "resumo": "386 lendários fora os 100%. Em 31/08 eram 138 no total. É daqui que sai o doce que falta.",
       "exemplares": [
         {
-          "numero": "#646",
-          "nomeEn": "kyurem",
-          "nome": "Kyurem",
-          "detalhe": "7 exemplares",
-          "nota": "Manter 2–3 (após a fusão)",
+          "numero": "#888",
+          "nomeEn": "zacian",
+          "nome": "Zacian",
+          "detalhe": "forma Herói",
+          "pc": 2723,
+          "nota": "Mais de 15 repetidos nos prints. Manter o Coroado 100%, o Coroado 3549, o shiny 2655 e um Herói de reserva.",
+          "status": "Transferir o resto vira doce do Coroado"
+        },
+        {
+          "numero": "#889",
+          "nomeEn": "zamazenta",
+          "nome": "Zamazenta",
+          "detalhe": "forma Herói",
+          "pc": 2730,
+          "nota": "Mais de 15 repetidos nos prints. Manter o 2730, o shiny 2671 e um de reserva: a forma Escudo Coroado é a nº 2 de Aço.",
           "status": "Transferir o resto"
         },
         {
           "numero": "#150",
           "nomeEn": "mewtwo",
           "nome": "Mewtwo",
-          "detalhe": "vários",
-          "nota": "Manter 4 (X, Y, sombroso, reserva)",
+          "nota": "Manter os quatro do Bloco 0 e o de Armadura 100%.",
+          "status": "Transferir o resto"
+        },
+        {
+          "numero": "#646",
+          "nomeEn": "kyurem",
+          "nome": "Kyurem",
+          "nota": "Manter o Branco 100% e o melhor dos outros, para o Preto.",
           "status": "Transferir o resto"
         },
         {
           "numero": "#484",
           "nomeEn": "palkia",
-          "nome": "Palkia",
-          "detalhe": "vários",
-          "nota": "Manter 2 (uma delas a Origem)",
-          "status": "Transferir o resto"
-        },
-        {
-          "numero": "#791",
-          "nomeEn": "solgaleo",
-          "nome": "Solgaleo",
-          "detalhe": "4 exemplares",
-          "nota": "Manter 1",
-          "status": "Transferir 3"
-        },
-        {
-          "numero": "#383",
-          "nomeEn": "groudon",
-          "nome": "Groudon",
-          "detalhe": "4 exemplares",
-          "nota": "Manter 2",
-          "status": "Transferir 2"
-        },
-        {
-          "numero": "#483",
-          "nomeEn": "dialga",
-          "nome": "Dialga",
-          "detalhe": "vários",
-          "nota": "Manter 2 (um deles a Origem)",
-          "status": "Transferir o resto"
-        },
-        {
-          "numero": "#792",
-          "nomeEn": "lunala",
-          "nome": "Lunala",
-          "detalhe": "4 exemplares",
-          "nota": "Manter 1",
-          "status": "Transferir 3"
-        },
-        {
-          "numero": "#487",
-          "nomeEn": "giratina-altered",
-          "nome": "Giratina",
-          "detalhe": "vários",
-          "nota": "Manter 2 (a Origem sombrosa e uma)",
-          "status": "Transferir o resto"
+          "nome": "Palkia Origem sombroso",
+          "pc": 2691,
+          "nota": "+20% de ataque.",
+          "status": "⛔ Não transferir"
         }
       ],
       "notas": [
-        "Critério: manter por IV, não por PC. Conferir antes de transferir.",
-        "⛔ Nunca entram na limpeza: sombrosos, shinies, e o Reshiram/Zekrom reservados para a fusão."
+        "Conferir o IV antes de transferir: 3 estrelas com 15 de ataque valem mais que PC.",
+        "⛔ Ficam sempre: sombrosos, shinies, os com fundo especial de que você gosta, e os marcados com estrela.",
+        "Os prints mostram só os lendários de PC mais alto. A lista completa dos 386 não foi conferida."
       ]
     }
   ],
   "estadoPorTipo": [
     {
       "tipo": "Electric",
-      "status": "buraco",
-      "titular": "Regieleki 1563 — depois da MT",
+      "status": "subnivelado",
+      "titular": "Magnezone 3165 → Regieleki (Troca Elétrica + Trovão)",
       "etiqueta": "RAID-ELETRICO",
       "reservas": [
         "Electrode 2009 (100%, fraco em reide)",
@@ -507,31 +569,45 @@
         "Zapdos 1495",
         "Raikou 1452"
       ],
-      "falta": "Trocar o golpe do Regieleki para Troca Elétrica e fortalecer. Para caçar: Raichu (tem Mega X e Y), Thundurus Therian ou Zeraora."
+      "falta": "Doce de Regieleki: tem 17 e precisa de ~220 até o nível 40. Enquanto isso, conferir se o Magnezone tem Faísca ou Troca Elétrica + Ataque Selvagem."
     },
     {
       "tipo": "Bug",
       "status": "magro",
-      "titular": "Heracross 2683 → Scizor 2145 → Escavalier 2146 (100%)",
+      "titular": "Scizor 3011 → Heracross 2683",
       "etiqueta": "RAID-INSETO",
       "reservas": [
-        "Heracross 2364",
+        "Scizor 2996",
+        "Scizor 2993 (shiny)",
+        "Escavalier 2146 (100%)",
         "Yanmega 2056",
-        "Pinsir 1582",
-        "Venomoth 1487 (100%)",
-        "Vikavolt 1110"
+        "Pinsir 1582"
       ],
-      "falta": "Usar a Mega do Heracross, com Cortador de Fúria + Megachifre. Para caçar: Beedrill e Pinsir, os dois com Mega."
+      "falta": "Deixar um dos seis Scizor com Cortador de Fúria + Tesoura X. O teto é a Mega Heracross, mas falta Mega Energia (0 de 200) e o golpe rápido de Inseto."
     },
     {
       "tipo": "Poison",
       "status": "magro",
-      "titular": "Gengar 2049, só com Bomba de Lodo",
-      "falta": "Fortalecer o Gengar sortudo, que serve também para Fantasma. Para caçar: Victreebel (tem Mega) ou Eternatus.",
+      "titular": "Roserade 2667, com Golpe Envenenado + Bomba de Lodo",
+      "falta": "Conferir os golpes do Roserade e abrir o segundo ataque do Gengar atrás de Bomba de Lodo. A Mega Gengar é a nº 2 de Venenoso.",
       "reservas": [
-        "Golbat 1581 (100%, evolui para Crobat)",
+        "Gengar 1612 (sortudo)",
+        "Golbat 1581 (100%)",
         "Venomoth 1487 (100%)"
       ]
+    },
+    {
+      "tipo": "Ghost",
+      "status": "subnivelado",
+      "titular": "Gengar 1612 (sortudo, via Mega) → Lunala 2289",
+      "etiqueta": "RAID-FANTASMA",
+      "reservas": [
+        "Gengar 2049",
+        "Drifblim 2427 (100%)",
+        "Giratina 2310 (Origem, sombrosa)",
+        "Golurk 2116"
+      ],
+      "falta": "Subir o Gengar sortudo e megaevoluir: dá para fazer hoje. O Chandelure 100% está com golpes de Fogo, então não cobre Fantasma."
     },
     {
       "tipo": "Grass",
@@ -539,9 +615,10 @@
       "titular": "Chesnaught 2533 → Venusaur 2720 (100%)",
       "etiqueta": "RAID-PLANTA",
       "reservas": [
+        "Exeggutor de Alola 3171",
         "Roserade 2667",
-        "Sceptile 1937 / 1908 (a espécie tem Mega — a melhor de Planta)",
         "Torterra 2695",
+        "Sceptile 1937 (a espécie tem Mega)",
         "Rillaboom 2026"
       ],
       "falta": "Não precisa caçar: é subir o Chesnaught sortudo, base da melhor Mega de Planta do ranking."
@@ -552,20 +629,20 @@
       "titular": "Mewtwo X 4724 (100%) → Espeon 3090 → Mewtwo Y 2387 (100%)",
       "etiqueta": "RAID-PSIQUICO",
       "reservas": [
+        "Mewtwo 2910",
+        "Espeon 2851",
         "Alakazam 2741 (a espécie tem Mega)",
-        "Metagross 2689 (modo Psíquico)",
-        "Espeon 2851"
+        "Metagross com Cabeçada Zen"
       ]
     },
     {
       "tipo": "Dark",
       "status": "excelente",
-      "titular": "Hydreigon 3764 → Hydreigon 3671 (100%) → Hydreigon 3625 (100%)",
+      "titular": "Hydreigon 3770 → 3764 → 3671 (100%)",
       "etiqueta": "RAID-SOMBRIO",
       "reservas": [
-        "Hydreigon 3474",
-        "Hydreigon 3222",
-        "Tyranitar 2434",
+        "Hydreigon 3634 · 3625 (100%) · 3595 · 3474 (shiny) · 3432 · 3377",
+        "Kingambit 3091",
         "Yveltal 2094"
       ]
     },
@@ -575,66 +652,57 @@
       "titular": "Mewtwo X 4724 (100%, Mega X) → Conkeldurr 3552 (100%) → Blaziken 2827 (100%)",
       "etiqueta": "RAID-LUTADOR",
       "reservas": [
+        "Conkeldurr 3513",
+        "Machamp 2985",
         "Heracross 2683",
         "Annihilape 2334 (100%)",
         "Terrakion 2332",
         "Hariyama 2263 (100%)",
         "Buzzwole 2451",
-        "Machamp 2165",
         "Lucario 1471"
-      ]
-    },
-    {
-      "tipo": "Steel",
-      "status": "excelente",
-      "titular": "Zacian Espada Coroada 3556 (100%) → Metagross 3390",
-      "etiqueta": "RAID-ACO",
-      "reservas": [
-        "Aggron 3173 (100%)",
-        "Bisharp 2431",
-        "Dialga 2283",
-        "Scizor 2145"
       ]
     },
     {
       "tipo": "Ground",
       "status": "pronto",
-      "titular": "Rhyperior 3733 (100%) → Garchomp 2915",
+      "titular": "Rhyperior 3733 (100%) → Garchomp 3611 (a espécie tem Mega)",
       "etiqueta": "RAID-TERRESTRE",
       "reservas": [
-        "Groudon 2885",
-        "Landorus 2223",
-        "Swampert 2358"
+        "Garchomp 3376 (shiny)",
+        "Rhyperior 3019",
+        "Garchomp 2915",
+        "Groudon 2885 (shiny)",
+        "Landorus 2223"
       ]
     },
     {
       "tipo": "Dragon",
       "status": "pronto",
-      "titular": "Salamence 3671 → Goodra 3455 (100%)",
+      "titular": "Salamence 3671 → Garchomp 3611 → Haxorus 3617",
       "etiqueta": "RAID-DRAGAO",
       "reservas": [
-        "Kyurem Branco 3289 (100%)",
-        "Garchomp 2915",
-        "Baxcalibur 2907",
-        "Palkia 2691 (Origem)"
+        "Goodra 3455 (100%)",
+        "Baxcalibur 3384",
+        "Latias 3383",
+        "Dragonite 3236 (a espécie tem Mega)",
+        "Palkia 2691 (Origem, sombroso)"
       ]
     },
     {
       "tipo": "Rock",
       "status": "pronto",
-      "titular": "Tyranitar 3285",
+      "titular": "Tyranitar 3285 → Tyranitar 3246",
       "etiqueta": "RAID-PEDRA",
       "reservas": [
         "Rhyperior 3733 (100%, com Derrubada)",
         "Aggron 3173 (100%)",
-        "Gigalith 2052",
-        "Rhydon 1786"
+        "Gigalith 2052"
       ]
     },
     {
       "tipo": "Fire",
       "status": "pronto",
-      "titular": "Chandelure 3289 (100%) → Blaziken 2827 (100%)",
+      "titular": "Chandelure 3289 (100%, Chama Furacão + Superaquecimento) → Blaziken 2827 (100%)",
       "etiqueta": "RAID-FOGO",
       "reservas": [
         "Delphox 2757",
@@ -646,51 +714,55 @@
       ]
     },
     {
+      "tipo": "Ice",
+      "status": "pronto",
+      "titular": "Kyurem Branco 3289 (100%) → Baxcalibur 3384",
+      "etiqueta": "RAID-GELO",
+      "reservas": [
+        "Baxcalibur 2866 (shiny)",
+        "Walrein 2860",
+        "Crabominable 2540",
+        "Cetitan 2375",
+        "Mamoswine 2096"
+      ]
+    },
+    {
+      "tipo": "Steel",
+      "status": "pronto",
+      "titular": "Metagross 3821 → Zacian Espada Coroada 3556 (100%, trocar o golpe rápido)",
+      "etiqueta": "RAID-ACO",
+      "reservas": [
+        "Metagross 3729 · 3645 · 3611 · 3601 · 3390",
+        "Aggron 3173 (100%)",
+        "Kingambit 3091",
+        "Dialga 2283"
+      ]
+    },
+    {
       "tipo": "Water",
       "status": "ok",
       "titular": "Gyarados 3246 (100%) → Kyogre 2798",
       "etiqueta": "RAID-AGUA",
       "reservas": [
+        "Empoleon 2881",
+        "Walrein 2860",
         "Greninja 2826",
         "Empoleon 2735 (100%)",
-        "Swampert 2358",
         "Mudkip 483 (100%, base da Mega Swampert)"
-      ]
-    },
-    {
-      "tipo": "Ice",
-      "status": "ok",
-      "titular": "Kyurem Branco 3289 (100%) → Baxcalibur 2907",
-      "etiqueta": "RAID-GELO",
-      "reservas": [
-        "Cetitan 2375",
-        "Mamoswine 2096",
-        "Crabominable 2540"
       ]
     },
     {
       "tipo": "Fairy",
       "status": "ok",
-      "titular": "Zacian Espada Coroada 3556 (100%, com Jogo Duro) → Enamorus 2387",
+      "titular": "Gardevoir 2836 (a espécie tem Mega) → Enamorus 2387",
       "etiqueta": "RAID-FADA",
       "reservas": [
+        "Zacian Espada Coroada 3556 (100%, falta Jogo Duro)",
+        "Xerneas 2684",
         "Florges 2588 (100%)",
         "Tinkaton 2469 (100%)",
         "Togekiss 2328",
-        "Gardevoir 2298",
         "Tapu Lele 1968"
-      ]
-    },
-    {
-      "tipo": "Ghost",
-      "status": "ok",
-      "titular": "Chandelure 3289 (100%, com Feitiço + Bola Sombria) → Lunala 2289",
-      "etiqueta": "RAID-FANTASMA",
-      "reservas": [
-        "Gengar 2049",
-        "Giratina 2310 (Origem, sombrosa)",
-        "Drifblim 2427 (100%)",
-        "Golurk 2116"
       ]
     },
     {
@@ -1355,45 +1427,63 @@
   },
   "ordemExecucao": [
     {
-      "id": "passo-v2-1",
-      "titulo": "Regieleki: trocar para Troca Elétrica",
-      "detalhe": "Uma MT rápida comum. Triplica o dano do golpe rápido e é o primeiro passo para fechar o Elétrico.",
+      "id": "passo-v3-3",
+      "titulo": "Fortalecer o Kyurem Branco 100%",
+      "detalhe": "Já tem Queimadura de Gelo e doce de sobra. Até o nível 40: ~194 mil de poeira e 220 doces.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v2-3",
+      "titulo": "Fortalecer o Gengar sortudo",
+      "detalhe": "Fantasma. Até o nível 40: ~113 mil de poeira e 248 doces (tem 709).",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-6",
+      "titulo": "Megaevoluir o Gengar",
+      "detalhe": "Custa 200 e você tem 665 de Mega Energia. Cobre Fantasma.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-7",
+      "titulo": "Zacian Espada Coroada: trocar para Garra de Metal",
+      "detalhe": "Está com Golpe de Ar, que é Voador. MT rápida comum, pode precisar de mais de uma.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-8",
+      "titulo": "Conferir os golpes de Magnezone, Scizor e Roserade",
+      "detalhe": "Se estiverem certos, já cobrem Elétrico, Inseto e Venenoso. Etiquetar na hora.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v2-5",
+      "titulo": "Limpar lendários repetidos",
+      "detalhe": "386 fora os 100%. Começar por Zacian, que rende o doce do Coroado, e Zamazenta.",
+      "concluido": false
+    },
+    {
+      "id": "passo-v3-4",
+      "titulo": "Fortalecer o Zacian Espada Coroada 100%",
+      "detalhe": "Tem 86 doces e precisa de 220 até o nível 40. Fazer depois da limpeza.",
       "concluido": false
     },
     {
       "id": "passo-v2-2",
       "titulo": "Fortalecer o Regieleki",
-      "detalhe": "Elétrico continua sendo o maior buraco da coleção.",
+      "detalhe": "Golpes já certos. Falta doce: tem 17 e precisa de ~220. Doce Raro e companheiro.",
       "concluido": false
     },
     {
-      "id": "passo-v3-1",
-      "titulo": "Heracross: preparar para a Mega",
-      "detalhe": "Inseto. Precisa de Cortador de Fúria + Megachifre.",
-      "concluido": false
-    },
-    {
-      "id": "passo-v2-3",
-      "titulo": "Gengar sortudo",
-      "detalhe": "Metade da poeira. Com Bomba de Lodo cobre Venenoso; com Bola Sombria, Fantasma.",
+      "id": "passo-v3-9",
+      "titulo": "Gengar: segundo ataque",
+      "detalhe": "50 mil de poeira e 50 doces. O alvo é Bomba de Lodo, para Venenoso.",
       "concluido": false
     },
     {
       "id": "passo-v3-2",
       "titulo": "Chesnaught sortudo",
       "detalhe": "Planta. Metade da poeira, com Chicote de Vinha.",
-      "concluido": false
-    },
-    {
-      "id": "passo-v3-3",
-      "titulo": "Fortalecer o Kyurem Branco 100%",
-      "detalhe": "Nível 25. Conferir antes se tem Queimadura de Gelo.",
-      "concluido": false
-    },
-    {
-      "id": "passo-v3-4",
-      "titulo": "Fortalecer o Zacian Espada Coroada 100%",
-      "detalhe": "Nível 25. Serve para Aço e Fada.",
       "concluido": false
     },
     {
@@ -1409,26 +1499,24 @@
       "concluido": false
     },
     {
-      "id": "passo-v2-5",
-      "titulo": "Limpar duplicatas de lendário",
-      "detalhe": "138 lendários. É daqui que sai o doce XL, que virou o gargalo.",
-      "concluido": false
-    },
-    {
       "id": "passo-v2-9",
-      "titulo": "Estudar as 6 MTs Elite",
-      "detalhe": "Decisão parada por opção. Reservar 1 para o Glaciar do Kyurem.",
+      "titulo": "Estudar as MTs Elite",
+      "detalhe": "Eram 6 em 31/08. Reservar 1 para o Glaciar do Kyurem Preto.",
       "concluido": false
     }
   ],
   "bloqueios": [
     {
-      "titulo": "Black Kyurem",
-      "motivo": "505 / 1.000 de Energia Voltaica"
+      "titulo": "Mega Heracross",
+      "motivo": "0 / 200 de Mega Energia"
     },
     {
-      "titulo": "Metagross → mega",
-      "motivo": "0 de Mega Energia"
+      "titulo": "Kyurem Preto",
+      "motivo": "505 / 1.000 de Energia Voltaica (em 31/08)"
+    },
+    {
+      "titulo": "Mega Metagross",
+      "motivo": "0 de Mega Energia (em 31/08)"
     }
   ],
   "etiquetas": {
@@ -1764,7 +1852,7 @@
     "licoes": [
       {
         "titulo": "O golpe rápido errado custa mais caro que o nível",
-        "corpo": "O Regieleki é o caso desta auditoria: Trovoada de Choques dá 4 de dano, Troca Elétrica dá 13. Mesmo Pokémon, mesmo nível, três vezes o dano — por uma MT comum de 102 paradas na bolsa. Nenhum fortalecimento entrega isso."
+        "corpo": "O caso da vez é o Zacian Espada Coroada 100%: tem Espada Colossal, de 200 de dano, mas o golpe rápido é Golpe de Ar, que é Voador. Com Garra de Metal, os dois golpes ganham bônus de tipo. O Regieleki já passou por isso: Trovoada de Choques dá 4, Troca Elétrica dá 13."
       },
       {
         "titulo": "PC alto ≠ bom atacante",
@@ -1817,6 +1905,12 @@
         "parece": "Fantasma",
         "ehNaVerdade": "Fogo",
         "motivo": "Sem golpe rápido de Fantasma"
+      },
+      {
+        "pokemon": "Chandelure",
+        "parece": "Fantasma",
+        "ehNaVerdade": "Fogo",
+        "motivo": "O 100% está com Chama Furacão + Superaquecimento"
       }
     ]
   },
@@ -1916,5 +2010,5 @@
       "descricao": "Limpeza em massa."
     }
   ],
-  "diagnostico": "Os 100% fecharam quase todos os buracos: Gelo com o Kyurem Branco, Fada e Aço com o Zacian Coroado, Voador com o Staraptor e Fantasma com o Chandelure. Restam quatro tipos. Elétrico, Inseto e Venenoso ainda precisam de um titular forte; Planta já tem o seu, só falta fortalecer."
+  "diagnostico": "A poeira mais que triplicou, de 1,2 para 4,3 milhões, e deixou de ser limite. O que trava agora é doce de lendário: Regieleki com 17, Zacian com 86. Ao mesmo tempo há 386 lendários na bolsa, boa parte Zacian e Zamazenta repetidos, então a limpeza paga o próximo passo. Kyurem Branco e Gengar sortudo já têm tudo para subir hoje."
 }
