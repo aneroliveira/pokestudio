@@ -113,6 +113,10 @@ async function vigiarScrapedDuck(estado) {
     // lista conforme o Leek Duck arquiva.
     if (evento.end && evento.end.slice(0, 16) < agora) continue;
 
+    // Quando o evento acaba, o ScrapedDuck zera as datas dele antes de tirar
+    // da lista. Sem isto, virava um "Atualizado: ? → ?" no dia seguinte.
+    if (!evento.end && anterior?.[evento.eventID]) continue;
+
     const assinatura = hash([evento.name, evento.start, evento.end, evento.extraData]);
     atual[evento.eventID] = assinatura;
 
@@ -260,7 +264,7 @@ async function enviarTelegram(texto) {
 
 if (process.argv.includes("--teste")) {
   await enviarTelegram(
-    "✅ <b>Vigia de eventos conectado!</b>\nOs avisos vão chegar aqui por volta de 9h17, 13h17, 17h17 e 21h17 quando houver novidade.",
+    "✅ <b>Vigia de eventos conectado!</b>\nOs avisos vão chegar aqui ao longo do dia, quando houver novidade.",
   );
   console.log("Mensagem de teste enviada.");
   process.exit(0);

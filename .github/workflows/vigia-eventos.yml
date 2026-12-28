@@ -9,10 +9,11 @@ name: Vigia de eventos
 
 on:
   schedule:
-    # 9h17, 13h17, 17h17 e 21h17 em Brasília (UTC−3). Fora do minuto :00 de
-    # propósito — é o horário mais cheio do agendador do GitHub, onde mais
-    # atrasa ou pula rodada.
-    - cron: "17 0,12,16,20 * * *"
+    # De hora em hora, das 7h17 às 23h17 em Brasília (UTC−3). O agendador do
+    # GitHub atrasa horas e pula rodadas: com 4 por dia, sobravam 1 a 3 e o
+    # aviso chegava até um dia depois. Com mais tentativas, perder algumas
+    # pesa menos. Fora do minuto :00 de propósito — é o mais cheio.
+    - cron: "17 0-2,10-23 * * *"
   workflow_dispatch:
     inputs:
       teste:
