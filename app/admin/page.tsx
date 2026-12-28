@@ -64,8 +64,11 @@ export default function AdminPage() {
     ABAS.map((item) => [item, abaPossuiDados(pokemon, item)]),
   ) as Partial<Record<Aba, boolean>>;
 
+  // Mesma largura e margem do MainHeader, pro título alinhar com o menu. Com
+  // o preview aberto, a grade avança só pra direita: o editor precisa do
+  // espaço e a margem esquerda continua alinhada.
   return (
-    <main className="mx-auto max-w-6xl p-8">
+    <main className="mx-auto max-w-[59rem] px-6 py-8">
       <div className="flex items-center justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold">Workspace de Pokémon</h1>
@@ -93,7 +96,7 @@ export default function AdminPage() {
 
       <div
         className={`mt-8 grid min-w-0 gap-8 ${
-          mostrarPreview ? "lg:grid-cols-[1fr_380px]" : ""
+          mostrarPreview ? "lg:grid-cols-[1fr_380px] xl:-mr-32" : ""
         }`}
       >
         <div className="min-w-0">
