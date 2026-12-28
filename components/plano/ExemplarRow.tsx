@@ -16,8 +16,18 @@ type ExemplarRowProps = {
  * que fazer, o card diz por quê.
  */
 export function ExemplarRow({ exemplar }: ExemplarRowProps) {
-  const { numero, nomeEn, nome, detalhe, pc, cobre, etiqueta, nota, status } =
-    exemplar;
+  const {
+    numero,
+    spriteId,
+    nomeEn,
+    nome,
+    detalhe,
+    pc,
+    cobre,
+    etiqueta,
+    nota,
+    status,
+  } = exemplar;
 
   return (
     <Link
@@ -25,7 +35,7 @@ export function ExemplarRow({ exemplar }: ExemplarRowProps) {
       className="flex items-center gap-3 rounded-xl px-2 py-2.5 transition-colors hover:bg-accent"
     >
       <Image
-        src={obterSpritePokemon(idDoNumero(numero))}
+        src={obterSpritePokemon(spriteId ?? idDoNumero(numero))}
         alt=""
         width={48}
         height={48}

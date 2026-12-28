@@ -8,8 +8,10 @@ import { Card } from "@/components/ui/Card";
 import { BlocoCard } from "@/components/plano/BlocoCard";
 import { OrdemExecucao, type Sincronia } from "@/components/plano/OrdemExecucao";
 import { EstadoPorTipo } from "@/components/plano/EstadoPorTipo";
+import { ColecaoHundos } from "@/components/plano/ColecaoHundos";
 import { Etiquetas } from "@/components/plano/Etiquetas";
 import { Aprendizados } from "@/components/plano/Aprendizados";
+import { formatarData } from "@/components/plano/formatarData";
 import type { Plano, ProgressoPlano } from "@/models/plano";
 import {
   aplicarProgresso,
@@ -24,16 +26,12 @@ const SECOES = [
   "Ordem de execução",
   "A auditoria",
   "Estado por tipo",
+  "Meus 100%",
   "Etiquetas",
   "Aprendizados",
 ] as const;
 
 type Secao = (typeof SECOES)[number];
-
-/** "2026-08-16" → "16/08/2026", sem passar por Date (que traria fuso). */
-function formatarData(iso: string): string {
-  return iso.split("-").reverse().join("/");
-}
 
 /** Conteúdo da curadoria de atacantes de reide — aba "Plano" do /admin. */
 export function PlanoView() {
@@ -237,6 +235,8 @@ export function PlanoView() {
           {secao === "Estado por tipo" && (
             <EstadoPorTipo estados={plano.estadoPorTipo} />
           )}
+
+          {secao === "Meus 100%" && <ColecaoHundos hundos={plano.hundos} />}
 
           {secao === "Etiquetas" && (
             <Etiquetas

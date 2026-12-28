@@ -30,6 +30,8 @@ export type StatusTipo =
  */
 export interface ExemplarPlano {
   numero: string;
+  /** Id do sprite quando a forma difere da base (Kyurem Branco → 10023). */
+  spriteId?: number;
   nomeEn: string;
   nome: string;
   /** Qualificador do exemplar: "sortudo", "3 Stars", "IV 100%", "×7". */
@@ -42,6 +44,21 @@ export interface ExemplarPlano {
   nota?: string;
   /** Veredito curto exibido à direita ("✅ alvo exato", "Manter 2"). */
   status?: string;
+}
+
+/** Um Pokémon IV 100% da coleção, conferido na busca `4*` do jogo. */
+export interface HundoColecao {
+  numero: string;
+  nomeEn: string;
+  nome: string;
+  spriteId?: number;
+  /** "shiny · sortudo", "purificado"... */
+  detalhe?: string;
+  pc: number;
+  /** Deduzido do PC: com IV 15/15/15, cada PC corresponde a um nível. */
+  nivel: number;
+  /** Tipagem da espécie/forma — não o papel dela no plano. */
+  tipos: TipoPokemon[];
 }
 
 export interface MovesetAlvo {
@@ -133,6 +150,8 @@ export interface Plano {
   };
   blocos: BlocoPlano[];
   estadoPorTipo: EstadoTipo[];
+  /** Retrato da coleção de 100%, com data própria: é mais novo que a auditoria. */
+  hundos: { data: string; exemplares: HundoColecao[] };
   ordemExecucao: PassoPlano[];
   bloqueios: BloqueioPlano[];
   etiquetas: {

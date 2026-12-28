@@ -16,7 +16,7 @@
           "numero": "#150",
           "nomeEn": "mewtwo",
           "nome": "Mewtwo X",
-          "detalhe": "sortudo · shiny · IV 100%",
+          "detalhe": "IV 100%",
           "pc": 4724,
           "cobre": [
             "Fighting"
@@ -28,7 +28,7 @@
           "numero": "#150",
           "nomeEn": "mewtwo",
           "nome": "Mewtwo Y",
-          "detalhe": "sortudo · shiny",
+          "detalhe": "IV 100%",
           "pc": 2387,
           "cobre": [
             "Psychic"
@@ -671,6 +671,656 @@
       ]
     }
   ],
+  "hundos": {
+    "data": "2026-12-28",
+    "exemplares": [
+      {
+        "numero": "#150",
+        "nomeEn": "mewtwo",
+        "nome": "Mewtwo X",
+        "pc": 4724,
+        "nivel": 50,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#464",
+        "nomeEn": "rhyperior",
+        "nome": "Rhyperior",
+        "pc": 3733,
+        "nivel": 40,
+        "tipos": [
+          "Ground",
+          "Rock"
+        ]
+      },
+      {
+        "numero": "#635",
+        "nomeEn": "hydreigon",
+        "nome": "Hydreigon",
+        "pc": 3671,
+        "nivel": 41,
+        "tipos": [
+          "Dark",
+          "Dragon"
+        ]
+      },
+      {
+        "numero": "#635",
+        "nomeEn": "hydreigon",
+        "nome": "Hydreigon",
+        "pc": 3625,
+        "nivel": 40,
+        "tipos": [
+          "Dark",
+          "Dragon"
+        ]
+      },
+      {
+        "numero": "#888",
+        "nomeEn": "zacian",
+        "nome": "Zacian Espada Coroada",
+        "pc": 3556,
+        "nivel": 25,
+        "tipos": [
+          "Fairy",
+          "Steel"
+        ],
+        "spriteId": 10188
+      },
+      {
+        "numero": "#534",
+        "nomeEn": "conkeldurr",
+        "nome": "Conkeldurr",
+        "pc": 3552,
+        "nivel": 45,
+        "tipos": [
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#706",
+        "nomeEn": "goodra",
+        "nome": "Goodra",
+        "pc": 3455,
+        "nivel": 39,
+        "tipos": [
+          "Dragon"
+        ]
+      },
+      {
+        "numero": "#706",
+        "nomeEn": "goodra",
+        "nome": "Goodra",
+        "pc": 3355,
+        "nivel": 37,
+        "tipos": [
+          "Dragon"
+        ]
+      },
+      {
+        "numero": "#609",
+        "nomeEn": "chandelure",
+        "nome": "Chandelure",
+        "pc": 3289,
+        "nivel": 40.5,
+        "tipos": [
+          "Ghost",
+          "Fire"
+        ]
+      },
+      {
+        "numero": "#646",
+        "nomeEn": "kyurem",
+        "nome": "Kyurem Branco",
+        "pc": 3289,
+        "nivel": 25,
+        "tipos": [
+          "Dragon",
+          "Ice"
+        ],
+        "spriteId": 10023
+      },
+      {
+        "numero": "#130",
+        "nomeEn": "gyarados",
+        "nome": "Gyarados",
+        "pc": 3246,
+        "nivel": 37,
+        "tipos": [
+          "Water",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#306",
+        "nomeEn": "aggron",
+        "nome": "Aggron",
+        "detalhe": "shiny · sortudo",
+        "pc": 3173,
+        "nivel": 44.5,
+        "tipos": [
+          "Steel",
+          "Rock"
+        ]
+      },
+      {
+        "numero": "#398",
+        "nomeEn": "staraptor",
+        "nome": "Staraptor",
+        "pc": 3156,
+        "nivel": 49,
+        "tipos": [
+          "Normal",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#306",
+        "nomeEn": "aggron",
+        "nome": "Aggron",
+        "pc": 3000,
+        "nivel": 40,
+        "tipos": [
+          "Steel",
+          "Rock"
+        ]
+      },
+      {
+        "numero": "#257",
+        "nomeEn": "blaziken",
+        "nome": "Blaziken",
+        "pc": 2827,
+        "nivel": 39.5,
+        "tipos": [
+          "Fire",
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#395",
+        "nomeEn": "empoleon",
+        "nome": "Empoleon",
+        "pc": 2735,
+        "nivel": 36,
+        "tipos": [
+          "Water",
+          "Steel"
+        ]
+      },
+      {
+        "numero": "#003",
+        "nomeEn": "venusaur",
+        "nome": "Venusaur",
+        "detalhe": "sortudo",
+        "pc": 2720,
+        "nivel": 40,
+        "tipos": [
+          "Grass",
+          "Poison"
+        ]
+      },
+      {
+        "numero": "#059",
+        "nomeEn": "arcanine",
+        "nome": "Arcanine",
+        "pc": 2662,
+        "nivel": 31.5,
+        "tipos": [
+          "Fire"
+        ]
+      },
+      {
+        "numero": "#392",
+        "nomeEn": "infernape",
+        "nome": "Infernape",
+        "pc": 2626,
+        "nivel": 38.5,
+        "tipos": [
+          "Fire",
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#671",
+        "nomeEn": "florges",
+        "nome": "Florges",
+        "pc": 2588,
+        "nivel": 28,
+        "tipos": [
+          "Fairy"
+        ]
+      },
+      {
+        "numero": "#959",
+        "nomeEn": "tinkaton",
+        "nome": "Tinkaton",
+        "pc": 2469,
+        "nivel": 47.5,
+        "tipos": [
+          "Fairy",
+          "Steel"
+        ]
+      },
+      {
+        "numero": "#426",
+        "nomeEn": "drifblim",
+        "nome": "Drifblim",
+        "pc": 2427,
+        "nivel": 41.5,
+        "tipos": [
+          "Ghost",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#150",
+        "nomeEn": "mewtwo",
+        "nome": "Mewtwo Y",
+        "pc": 2387,
+        "nivel": 20,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#979",
+        "nomeEn": "annihilape",
+        "nome": "Annihilape",
+        "detalhe": "purificado",
+        "pc": 2334,
+        "nivel": 25,
+        "tipos": [
+          "Fighting",
+          "Ghost"
+        ]
+      },
+      {
+        "numero": "#157",
+        "nomeEn": "typhlosion",
+        "nome": "Typhlosion",
+        "pc": 2311,
+        "nivel": 28,
+        "tipos": [
+          "Fire"
+        ]
+      },
+      {
+        "numero": "#297",
+        "nomeEn": "hariyama",
+        "nome": "Hariyama",
+        "detalhe": "purificado",
+        "pc": 2263,
+        "nivel": 28,
+        "tipos": [
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#589",
+        "nomeEn": "escavalier",
+        "nome": "Escavalier",
+        "detalhe": "sortudo · purificado",
+        "pc": 2146,
+        "nivel": 26,
+        "tipos": [
+          "Bug",
+          "Steel"
+        ]
+      },
+      {
+        "numero": "#916",
+        "nomeEn": "oinkologne-male",
+        "nome": "Oinkologne",
+        "pc": 2049,
+        "nivel": 27.5,
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "numero": "#101",
+        "nomeEn": "electrode",
+        "nome": "Electrode",
+        "detalhe": "purificado",
+        "pc": 2009,
+        "nivel": 37,
+        "tipos": [
+          "Electric"
+        ]
+      },
+      {
+        "numero": "#150",
+        "nomeEn": "mewtwo",
+        "nome": "Mewtwo de Armadura",
+        "pc": 1821,
+        "nivel": 20,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#576",
+        "nomeEn": "gothitelle",
+        "nome": "Gothitelle",
+        "detalhe": "sortudo",
+        "pc": 1797,
+        "nivel": 26,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#036",
+        "nomeEn": "clefable",
+        "nome": "Clefable",
+        "pc": 1741,
+        "nivel": 25,
+        "tipos": [
+          "Fairy"
+        ]
+      },
+      {
+        "numero": "#424",
+        "nomeEn": "ambipom",
+        "nome": "Ambipom",
+        "detalhe": "purificado",
+        "pc": 1727,
+        "nivel": 25,
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "numero": "#754",
+        "nomeEn": "lurantis",
+        "nome": "Lurantis",
+        "pc": 1678,
+        "nivel": 24.5,
+        "tipos": [
+          "Grass"
+        ]
+      },
+      {
+        "numero": "#124",
+        "nomeEn": "jynx",
+        "nome": "Jynx",
+        "pc": 1642,
+        "nivel": 22.5,
+        "tipos": [
+          "Ice",
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#042",
+        "nomeEn": "golbat",
+        "nome": "Golbat",
+        "pc": 1581,
+        "nivel": 28,
+        "tipos": [
+          "Poison",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#049",
+        "nomeEn": "venomoth",
+        "nome": "Venomoth",
+        "detalhe": "purificado",
+        "pc": 1487,
+        "nivel": 25,
+        "tipos": [
+          "Bug",
+          "Poison"
+        ]
+      },
+      {
+        "numero": "#277",
+        "nomeEn": "swellow",
+        "nome": "Swellow",
+        "pc": 1481,
+        "nivel": 27,
+        "tipos": [
+          "Normal",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#606",
+        "nomeEn": "beheeyem",
+        "nome": "Beheeyem",
+        "pc": 1415,
+        "nivel": 18,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#006",
+        "nomeEn": "charizard",
+        "nome": "Charizard",
+        "pc": 1362,
+        "nivel": 16.5,
+        "tipos": [
+          "Fire",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#670",
+        "nomeEn": "floette",
+        "nome": "Floette",
+        "pc": 1269,
+        "nivel": 29,
+        "tipos": [
+          "Fairy"
+        ]
+      },
+      {
+        "numero": "#044",
+        "nomeEn": "gloom",
+        "nome": "Gloom",
+        "pc": 1248,
+        "nivel": 26,
+        "tipos": [
+          "Grass",
+          "Poison"
+        ]
+      },
+      {
+        "numero": "#226",
+        "nomeEn": "mantine",
+        "nome": "Mantine",
+        "pc": 1204,
+        "nivel": 20,
+        "tipos": [
+          "Water",
+          "Flying"
+        ]
+      },
+      {
+        "numero": "#615",
+        "nomeEn": "cryogonal",
+        "nome": "Cryogonal",
+        "pc": 1199,
+        "nivel": 15,
+        "tipos": [
+          "Ice"
+        ]
+      },
+      {
+        "numero": "#820",
+        "nomeEn": "greedent",
+        "nome": "Greedent",
+        "pc": 1015,
+        "nivel": 15,
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "numero": "#687",
+        "nomeEn": "malamar",
+        "nome": "Malamar",
+        "pc": 1011,
+        "nivel": 15,
+        "tipos": [
+          "Dark",
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#155",
+        "nomeEn": "cyndaquil",
+        "nome": "Cyndaquil",
+        "detalhe": "sortudo",
+        "pc": 1005,
+        "nivel": 42,
+        "tipos": [
+          "Fire"
+        ]
+      },
+      {
+        "numero": "#262",
+        "nomeEn": "mightyena",
+        "nome": "Mightyena",
+        "pc": 963,
+        "nivel": 17.5,
+        "tipos": [
+          "Dark"
+        ]
+      },
+      {
+        "numero": "#459",
+        "nomeEn": "snover",
+        "nome": "Snover",
+        "pc": 960,
+        "nivel": 29,
+        "tipos": [
+          "Grass",
+          "Ice"
+        ]
+      },
+      {
+        "numero": "#918",
+        "nomeEn": "spidops",
+        "nome": "Spidops",
+        "pc": 723,
+        "nivel": 15,
+        "tipos": [
+          "Bug"
+        ]
+      },
+      {
+        "numero": "#562",
+        "nomeEn": "yamask",
+        "nome": "Yamask",
+        "detalhe": "purificado",
+        "pc": 701,
+        "nivel": 25,
+        "tipos": [
+          "Ghost"
+        ]
+      },
+      {
+        "numero": "#670",
+        "nomeEn": "floette",
+        "nome": "Floette",
+        "detalhe": "apelido \"Flabébé\"",
+        "pc": 656,
+        "nivel": 15,
+        "tipos": [
+          "Fairy"
+        ]
+      },
+      {
+        "numero": "#053",
+        "nomeEn": "persian",
+        "nome": "Persian",
+        "pc": 627,
+        "nivel": 13,
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "numero": "#202",
+        "nomeEn": "wobbuffet",
+        "nome": "Wobbuffet",
+        "pc": 586,
+        "nivel": 20,
+        "tipos": [
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#296",
+        "nomeEn": "makuhita",
+        "nome": "Makuhita",
+        "detalhe": "purificado",
+        "pc": 583,
+        "nivel": 25,
+        "tipos": [
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#296",
+        "nomeEn": "makuhita",
+        "nome": "Makuhita",
+        "detalhe": "purificado",
+        "pc": 583,
+        "nivel": 25,
+        "tipos": [
+          "Fighting"
+        ]
+      },
+      {
+        "numero": "#588",
+        "nomeEn": "karrablast",
+        "nome": "Karrablast",
+        "pc": 574,
+        "nivel": 17,
+        "tipos": [
+          "Bug"
+        ]
+      },
+      {
+        "numero": "#079",
+        "nomeEn": "slowpoke",
+        "nome": "Slowpoke",
+        "pc": 490,
+        "nivel": 14,
+        "tipos": [
+          "Water",
+          "Psychic"
+        ]
+      },
+      {
+        "numero": "#258",
+        "nomeEn": "mudkip",
+        "nome": "Mudkip",
+        "pc": 483,
+        "nivel": 15,
+        "tipos": [
+          "Water"
+        ]
+      },
+      {
+        "numero": "#686",
+        "nomeEn": "inkay",
+        "nome": "Inkay",
+        "pc": 344,
+        "nivel": 13,
+        "tipos": [
+          "Dark",
+          "Psychic"
+        ]
+      }
+    ]
+  },
   "ordemExecucao": [
     {
       "id": "passo-v2-1",
